@@ -4,48 +4,68 @@
     "pattern": "I am {name}.",
     "cefr": "A1",
     "visualClue": "wave_gesture",
-    "examples": ["I am James.", "I am a teacher."]
+    "examples": [
+      "I am James.",
+      "I am a teacher."
+    ]
   },
   {
     "id": "gp_this_is",
     "pattern": "This is {noun}.",
     "cefr": "A1",
     "visualClue": "point_gesture",
-    "examples": ["This is my friend.", "This is a key."]
+    "examples": [
+      "This is my friend.",
+      "This is a key."
+    ]
   },
   {
     "id": "gp_asking_name",
     "pattern": "What is your name?",
     "cefr": "A1",
     "visualClue": "curious_expression",
-    "examples": ["Hello, what is your name?"]
+    "examples": [
+      "Hello, what is your name?"
+    ]
   },
   {
     "id": "gp_there_is_are",
     "pattern": "There is {singular_object} in the {room}.",
     "cefr": "A1",
     "visualClue": "point_object",
-    "examples": ["There is a sofa in the living room.", "There are two lamps in the bedroom."]
+    "examples": [
+      "There is a sofa in the living room.",
+      "There are two lamps in the bedroom."
+    ]
   },
   {
     "id": "gp_where_is",
     "pattern": "Where is the {object}?",
     "cefr": "A1",
     "visualClue": "search_gesture",
-    "examples": ["Where is the key?", "Where is the desk?"]
+    "examples": [
+      "Where is the key?",
+      "Where is the desk?"
+    ]
   },
   {
-    "id": "gp_present_simple_A0",
+    "id": "gp_present_simple_A1",
     "pattern": "I eat {food}.",
     "cefr": "A1",
     "visualClue": "eating_animation",
-    "examples": ["I eat an apple.", "I eat bread."]
+    "examples": [
+      "I eat an apple.",
+      "I eat bread."
+    ]
   },
   {
     "id": "gp_past_simple_A1",
     "pattern": "I visited {place}.",
     "cefr": "A1",
     "visualClue": "calendar_yesterday_highlight",
-    "examples": ["I visited the museum.", "I visited the bakery."]
+    "examples": [
+      "I visited the museum.",
+      "I visited the bakery."
+    ]
   }
 ]

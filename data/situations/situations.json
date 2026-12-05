@@ -1,5 +1,5 @@
 {
-  "A0_situations": [
+  "A1_situations": [
     {
       "id": "sit_kitchen_apple",
       "cefr": "A1",
@@ -7,10 +7,12 @@
       "speechRate": 0.65,
       "highlighting": true,
       "context": "kitchen_table",
-      "actionSequence": ["point_apple", "highlight_apple", "eat_animation"]
-    }
-  ],
-  "A1_situations": [
+      "actionSequence": [
+        "point_apple",
+        "highlight_apple",
+        "eat_animation"
+      ]
+    },
     {
       "id": "sit_bakery_order",
       "cefr": "A1",
