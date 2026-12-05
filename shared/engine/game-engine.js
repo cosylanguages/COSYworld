@@ -8,17 +8,17 @@ export const LANGUAGES = [
   { code: "english", name: "English", flag: "🇬🇧", native: "English" },
   { code: "french", name: "French", flag: "🇫🇷", native: "Français" },
   { code: "italian", name: "Italian", flag: "🇮🇹", native: "Italiano" },
-  { code: "russian", name: "Russian", flag: "🇷🇺", native: "Русский" },
-  { code: "greek", name: "Greek", flag: "🇬🇷", native: "Ελληνικά" },
   { code: "spanish", name: "Spanish", flag: "🇪🇸", native: "Español" },
   { code: "german", name: "German", flag: "🇩🇪", native: "Deutsch" },
+  { code: "russian", name: "Russian", flag: "🇷🇺", native: "Русский" },
+  { code: "greek", name: "Greek", flag: "🇬🇷", native: "Ελληνικά" },
   { code: "portuguese", name: "Portuguese", flag: "🇵🇹", native: "Português" },
-  { code: "dutch", name: "Dutch", flag: "🇳🇱", native: "Nederlands" },
-  { code: "polish", name: "Polish", flag: "🇵🇱", native: "Polski" },
-  { code: "turkish", name: "Turkish", flag: "🇹🇷", native: "Türkçe" },
-  { code: "arabic", name: "Arabic", flag: "🇸🇦", native: "العربية" },
-  { code: "chinese", name: "Chinese", flag: "🇨🇳", native: "中文" },
-  { code: "japanese", name: "Japanese", flag: "🇯🇵", native: "日本語" }
+  { code: "armenian", name: "Armenian", flag: "🇦🇲", native: "Հայերեն" },
+  { code: "georgian", name: "Georgian", flag: "🇬🇪", native: "ქართული" },
+  { code: "breton", name: "Breton", flag: "🏴󠁧󠁢󠁷󠁬", native: "Brezhoneg" },
+  { code: "tatar", name: "Tatar", flag: "🐺", native: "Татарча" },
+  { code: "bashkir", name: "Bashkir", flag: "🏹", native: "Башҡортса" },
+  { code: "chuvash", name: "Chuvash", flag: "🌸", native: "Чӑвашла" }
 ];
 
 export const CHARACTERS = {

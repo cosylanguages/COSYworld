@@ -45,17 +45,17 @@ COSY World natively supports 14 target languages with flag icons, speech synthes
 1. 🇬🇧 **English**
 2. 🇫🇷 **French**
 3. 🇮🇹 **Italian**
-4. 🇷🇺 **Russian**
-5. 🇬🇷 **Greek**
-6. 🇪🇸 **Spanish**
-7. 🇩🇪 **German**
+4. 🇪🇸 **Spanish**
+5. 🇩🇪 **German**
+6. 🇷🇺 **Russian**
+7. 🇬🇷 **Greek**
 8. 🇵🇹 **Portuguese**
-9. 🇳🇱 **Dutch**
-10. 🇵🇱 **Polish**
-11. 🇹🇷 **Turkish**
-12. 🇸🇦 **Arabic**
-13. 🇨🇳 **Chinese**
-14. 🇯🇵 **Japanese**
+9. 🇦🇲 **Armenian**
+10. 🇬🇪 **Georgian**
+11. 🏴󠁧󠁢󠁷󠁬 **Breton**
+12. 🐺 **Tatar**
+13. 🏹 **Bashkir**
+14. 🌸 **Chuvash**
 
 ---
 
