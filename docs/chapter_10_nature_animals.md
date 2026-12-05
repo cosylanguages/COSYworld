@@ -64,12 +64,12 @@ Branching dialogue trees for Chapter 10 are stored as JSON files under `data/dia
 
 | Word / Term | CEFR | Category | Price (Coins) | Hotspot Object | Scene Location |
 | --- | --- | --- | --- | --- | --- |
-| `cow` | A0 | nature/animal | 0 | `farm_cow` | `farm` |
-| `sheep` | A0 | nature/animal | 0 | `farm_sheep` | `farm` |
-| `deer` | A0 | nature/wildlife | 0 | `forest_deer` | `forest` |
-| `duck` | A0 | nature/wildlife | 0 | `lake_duck` | `lake` |
-| `weather` | A0 | nature/weather | 0 | `weather_indicator` | `farm` |
-| `flower` | A0 | nature/plant | 0 | `flower_bed` | `community_garden` |
+| `cow` | A1 | nature/animal | 0 | `farm_cow` | `farm` |
+| `sheep` | A1 | nature/animal | 0 | `farm_sheep` | `farm` |
+| `deer` | A1 | nature/wildlife | 0 | `forest_deer` | `forest` |
+| `duck` | A1 | nature/wildlife | 0 | `lake_duck` | `lake` |
+| `weather` | A1 | nature/weather | 0 | `weather_indicator` | `farm` |
+| `flower` | A1 | nature/plant | 0 | `flower_bed` | `community_garden` |
 
 ---
 

@@ -70,7 +70,7 @@ export class InventoryManager {
                         return `
                             <div class="cw-item-card" style="text-align:left; background:${isUnlocked ? '#f0fdf4' : '#fffbe2'}; border:1px solid ${isUnlocked ? '#34d399' : '#fcd34d'}; padding:0.75rem; border-radius:12px; margin-bottom:1rem;">
                                 <div style="font-size:0.85rem; font-weight:700; color:${isUnlocked ? '#065f46' : '#92400e'};">
-                                    🌳 Grammar Focus: ${gp.title} (${gp.difficulty || 'A0'})
+                                    🌳 Grammar Focus: ${gp.title} (${gp.difficulty || 'A1'})
                                 </div>
                                 <div style="font-size:0.8rem; color:var(--text-main); margin-top:0.25rem;">
                                     ${gp.rule}

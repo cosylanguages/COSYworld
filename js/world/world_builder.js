@@ -45,7 +45,7 @@ export class WorldBuilder {
         const normalized = {
             id: rawData.id || districtId,
             district: rawData.district || 'COSY Town',
-            level: rawData.level || 'A0',
+            level: rawData.level || 'A1',
             icon: rawData.icon || '🏙️',
             name: rawData.name || { en: districtId },
             viewBox: rawData.viewBox || '0 0 800 500',

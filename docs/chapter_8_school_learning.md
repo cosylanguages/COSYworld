@@ -58,13 +58,13 @@ Branching dialogue trees for Chapter 8 are stored as JSON files under `data/dial
 
 | Word / Term | CEFR | Category | Price (Coins) | Hotspot Object | Scene Location |
 | --- | --- | --- | --- | --- | --- |
-| `blackboard` | A0 | structure/school | 0 | `blackboard` | `school` |
-| `desk` | A0 | furniture/school | 0 | `student_desk` | `school` |
-| `globe` | A0 | item/school | 0 | `globe` | `school_library` |
-| `computer` | A0 | appliance/tech | 0 | `computer_terminal` | `computer_lab` |
-| `pencil case` | A0 | item/stationery | 0 | `pencil_case` | `language_classroom` |
-| `dictionary` | A0 | item/book | 20 | `dictionary_book` | `school_library` |
-| `notebook` | A0 | item/stationery | 5 | `paper_notebook` | `school_library` |
+| `blackboard` | A1 | structure/school | 0 | `blackboard` | `school` |
+| `desk` | A1 | furniture/school | 0 | `student_desk` | `school` |
+| `globe` | A1 | item/school | 0 | `globe` | `school_library` |
+| `computer` | A1 | appliance/tech | 0 | `computer_terminal` | `computer_lab` |
+| `pencil case` | A1 | item/stationery | 0 | `pencil_case` | `language_classroom` |
+| `dictionary` | A1 | item/book | 20 | `dictionary_book` | `school_library` |
+| `notebook` | A1 | item/stationery | 5 | `paper_notebook` | `school_library` |
 
 ---
 

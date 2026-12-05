@@ -63,22 +63,22 @@ Branching dialogue trees for Chapter 5 are stored as JSON files under `data/dial
 
 | Word / Term | CEFR | Category | Price (Coins) | Hotspot Object | Scene Location |
 | --- | --- | --- | --- | --- | --- |
-| `baguette` | A0 | food | 10 | `baguette` | `bakery` |
-| `croissant` | A0 | food | 5 | `croissant` | `bakery` |
-| `apple` | A0 | food/fruit | 3 | `apple` | `fruit_market` |
-| `banana` | A0 | food/fruit | 4 | `banana` | `fruit_market` |
-| `orange` | A0 | food/fruit | 4 | `orange` | `fruit_market` |
-| `shopping basket` | A0 | item/shopping | 8 | `shopping_basket` | `supermarket` |
-| `shopping cart` | A0 | item/shopping | 15 | `shopping_cart` | `supermarket` |
-| `milk` | A0 | food/dairy | 6 | `milk` | `supermarket` |
-| `cheese` | A0 | food/dairy | 12 | `cheese` | `supermarket` |
-| `coin purse` | A0 | item/money | 0 | `coins_purse` | `supermarket` |
-| `shirt` | A0 | clothing | 25 | `shirt` | `clothing_store` |
-| `dress` | A0 | clothing | 40 | `dress_rack` | `clothing_store` |
-| `jacket` | A0 | clothing | 50 | `jacket` | `clothing_store` |
-| `novel` | A0 | item/book | 15 | `novel_stack` | `bookshop` |
-| `dictionary` | A0 | item/book | 20 | `dictionary_book` | `bookshop` |
-| `notebook` | A0 | item/stationery | 5 | `paper_notebook` | `bookshop` |
+| `baguette` | A1 | food | 10 | `baguette` | `bakery` |
+| `croissant` | A1 | food | 5 | `croissant` | `bakery` |
+| `apple` | A1 | food/fruit | 3 | `apple` | `fruit_market` |
+| `banana` | A1 | food/fruit | 4 | `banana` | `fruit_market` |
+| `orange` | A1 | food/fruit | 4 | `orange` | `fruit_market` |
+| `shopping basket` | A1 | item/shopping | 8 | `shopping_basket` | `supermarket` |
+| `shopping cart` | A1 | item/shopping | 15 | `shopping_cart` | `supermarket` |
+| `milk` | A1 | food/dairy | 6 | `milk` | `supermarket` |
+| `cheese` | A1 | food/dairy | 12 | `cheese` | `supermarket` |
+| `coin purse` | A1 | item/money | 0 | `coins_purse` | `supermarket` |
+| `shirt` | A1 | clothing | 25 | `shirt` | `clothing_store` |
+| `dress` | A1 | clothing | 40 | `dress_rack` | `clothing_store` |
+| `jacket` | A1 | clothing | 50 | `jacket` | `clothing_store` |
+| `novel` | A1 | item/book | 15 | `novel_stack` | `bookshop` |
+| `dictionary` | A1 | item/book | 20 | `dictionary_book` | `bookshop` |
+| `notebook` | A1 | item/stationery | 5 | `paper_notebook` | `bookshop` |
 
 ---
 

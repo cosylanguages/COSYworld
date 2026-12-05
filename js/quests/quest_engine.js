@@ -107,7 +107,7 @@ export class QuestEngine {
         const category = QuestEngine.normalizeCategory(raw.category || rawType);
         const title = raw.title || 'Untitled Quest';
         const description = raw.description || '';
-        const difficulty = raw.difficulty || 'A0';
+        const difficulty = raw.difficulty || 'A1';
 
         // Merge unlockConditions and requirements
         const rawReqs = raw.requirements || {};

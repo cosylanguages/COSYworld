@@ -37,7 +37,7 @@ Create `data/dlc/my_expansion/manifest.json`:
 
 - Use globally unique IDs for districts, objects, NPCs, quests, and chapters. Collisions are rejected during loading.
 - Add new scenes to `districts` and connect them with `connections` or `doors`.
-- Give every new scene a `level` such as `A0`, `A1`, or `B1` and a local `backgroundImage` when available.
+- Give every new scene a `level` such as `A1`, `A1`, or `B1` and a local `backgroundImage` when available.
 - Put every visible vocabulary item in the scene `objects` list and provide its coordinates in the shared object data so it becomes a hotspot.
 - Add NPC profiles to `npcs`, their scene placement to `npcSpawns`, and dialogue trees to `content.dialogues`.
 - Use a new chapter entry for a new campaign arc. Its `startQuestId` and `completionQuestId` define the progression boundary.

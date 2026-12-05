@@ -228,7 +228,7 @@ export class HUDManager {
 
             body.innerHTML = gameData.grammarTree.map(g => {
                 const isUnlocked = state.unlockedGrammar && state.unlockedGrammar.has(g.id);
-                const cefrLevel = g.difficulty || g.cefr || 'A0';
+                const cefrLevel = g.difficulty || g.cefr || 'A1';
 
                 let unlockReqText = '';
                 if (!isUnlocked && g.unlockRequirements && g.unlockRequirements.quests) {

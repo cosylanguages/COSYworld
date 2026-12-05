@@ -62,22 +62,22 @@ Branching dialogue trees for Chapter 2 are stored as JSON files under `data/dial
 ### Physical Hotspots (Household, Furniture & Electronics)
 | Word | CEFR | Category | Hotspot Object | Scene Location |
 | --- | --- | --- | --- | --- |
-| `living room` | A0 | rooms | `sofa` | `apartment_living` |
-| `kitchen` | A0 | rooms | `fridge` | `apartment_kitchen` |
-| `bedroom` | A0 | rooms | `bed` | `apartment_bedroom` |
-| `bathroom` | A0 | rooms | `towel` | `apartment_bathroom` |
-| `balcony` | A0 | rooms | `balcony_chair` | `apartment_balcony` |
-| `sofa` | A0 | furniture | `sofa` | `apartment_living` |
-| `table` | A0 | furniture | `coffee_table` | `apartment_living` |
-| `chair` | A0 | furniture | `balcony_chair` | `apartment_balcony` |
-| `bed` | A0 | furniture | `bed` | `apartment_bedroom` |
-| `desk` | A0 | furniture | `desk` | `apartment_bedroom` |
-| `television` | A0 | electronics | `tv` | `apartment_living` |
-| `lamp` | A0 | electronics | `lamp` | `apartment_living` |
-| `fridge` | A0 | appliances | `fridge` | `apartment_kitchen` |
-| `kettle` | A0 | appliances | `kettle` | `apartment_kitchen` |
-| `towel` | A0 | household | `towel` | `apartment_bathroom` |
-| `soap` | A0 | household | `soap` | `apartment_bathroom` |
+| `living room` | A1 | rooms | `sofa` | `apartment_living` |
+| `kitchen` | A1 | rooms | `fridge` | `apartment_kitchen` |
+| `bedroom` | A1 | rooms | `bed` | `apartment_bedroom` |
+| `bathroom` | A1 | rooms | `towel` | `apartment_bathroom` |
+| `balcony` | A1 | rooms | `balcony_chair` | `apartment_balcony` |
+| `sofa` | A1 | furniture | `sofa` | `apartment_living` |
+| `table` | A1 | furniture | `coffee_table` | `apartment_living` |
+| `chair` | A1 | furniture | `balcony_chair` | `apartment_balcony` |
+| `bed` | A1 | furniture | `bed` | `apartment_bedroom` |
+| `desk` | A1 | furniture | `desk` | `apartment_bedroom` |
+| `television` | A1 | electronics | `tv` | `apartment_living` |
+| `lamp` | A1 | electronics | `lamp` | `apartment_living` |
+| `fridge` | A1 | appliances | `fridge` | `apartment_kitchen` |
+| `kettle` | A1 | appliances | `kettle` | `apartment_kitchen` |
+| `towel` | A1 | household | `towel` | `apartment_bathroom` |
+| `soap` | A1 | household | `soap` | `apartment_bathroom` |
 
 ### Abstract Concepts & Interactive Minigames (`data/minigames/minigames.json`)
 - **Colors** (`red`, `blue`, `green`, `yellow`, `white`, `black`): Mastered through `mg_color_match_1` ("🎨 Name the Color Challenge").

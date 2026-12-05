@@ -70,12 +70,12 @@ Branching dialogue trees for Chapter 11 are stored as JSON files under `data/dia
 
 | Word / Term | CEFR | Category | Price (Coins) | Hotspot Object | Scene Location |
 | --- | --- | --- | --- | --- | --- |
-| `stethoscope` | A0 | item/medical | 0 | `stethoscope_tool` | `doctor_office` |
-| `thermometer` | A0 | item/medical | 0 | `thermometer_item` | `hospital` |
-| `football` | A0 | item/sports | 0 | `football_ball` | `football_field` |
-| `goggles` | A0 | item/sports | 0 | `swimming_goggles` | `swimming_pool` |
-| `basketball` | A0 | item/sports | 0 | `basketball_hoop` | `basketball_court` |
-| `yoga mat` | A0 | item/wellness | 0 | `yoga_mat_item` | `yoga_studio` |
+| `stethoscope` | A1 | item/medical | 0 | `stethoscope_tool` | `doctor_office` |
+| `thermometer` | A1 | item/medical | 0 | `thermometer_item` | `hospital` |
+| `football` | A1 | item/sports | 0 | `football_ball` | `football_field` |
+| `goggles` | A1 | item/sports | 0 | `swimming_goggles` | `swimming_pool` |
+| `basketball` | A1 | item/sports | 0 | `basketball_hoop` | `basketball_court` |
+| `yoga mat` | A1 | item/wellness | 0 | `yoga_mat_item` | `yoga_studio` |
 
 ---
 

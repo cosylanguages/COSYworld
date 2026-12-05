@@ -3,7 +3,7 @@
     "apple": {
       "id": "apple",
       "word": "apple",
-      "cefr": "A0",
+      "cefr": "A1",
       "category": "food",
       "scene": "apartment_kitchen",
       "audio": "apple.mp3",
@@ -15,7 +15,7 @@
     "vocab_door": {
       "id": "vocab_door",
       "word": "door",
-      "cefr": "A0",
+      "cefr": "A1",
       "category": "furniture",
       "scene": "apartment_living",
       "audio": "door.mp3",
@@ -27,7 +27,7 @@
     "vocab_key": {
       "id": "vocab_key",
       "word": "key",
-      "cefr": "A0",
+      "cefr": "A1",
       "category": "tools",
       "scene": "apartment_living",
       "audio": "key.mp3",

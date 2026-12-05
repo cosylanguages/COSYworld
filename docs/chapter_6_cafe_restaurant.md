@@ -53,16 +53,16 @@ Branching dialogue trees for Chapter 6 are stored as JSON files under `data/dial
 
 | Word / Term | CEFR | Category | Price (Coins) | Hotspot Object | Scene Location |
 | --- | --- | --- | --- | --- | --- |
-| `espresso` | A0 | food/drink | 3 | `coffee_cup` | `cafe` |
-| `cappuccino` | A0 | food/drink | 4 | `cappuccino` | `cafe` |
-| `tea` | A0 | food/drink | 5 | `tea_pot` | `cafe` |
-| `menu` | A0 | item/dining | 0 | `menu_card` | `restaurant`, `cafe` |
-| `soup` | A0 | food/dish | 12 | `soup_bowl` | `restaurant` |
-| `pasta` | A0 | food/dish | 18 | `pasta_plate` | `restaurant` |
-| `cutlery` | A0 | item/dining | 0 | `cutlery_set` | `restaurant`, `outdoor_terrace` |
-| `terrace table` | A0 | furniture | 0 | `terrace_table` | `outdoor_terrace` |
-| `parasol` | A0 | structure | 0 | `terrace_umbrella` | `outdoor_terrace` |
-| `cake` | A0 | food/dessert | 8 | `dessert_cake` | `outdoor_terrace` |
+| `espresso` | A1 | food/drink | 3 | `coffee_cup` | `cafe` |
+| `cappuccino` | A1 | food/drink | 4 | `cappuccino` | `cafe` |
+| `tea` | A1 | food/drink | 5 | `tea_pot` | `cafe` |
+| `menu` | A1 | item/dining | 0 | `menu_card` | `restaurant`, `cafe` |
+| `soup` | A1 | food/dish | 12 | `soup_bowl` | `restaurant` |
+| `pasta` | A1 | food/dish | 18 | `pasta_plate` | `restaurant` |
+| `cutlery` | A1 | item/dining | 0 | `cutlery_set` | `restaurant`, `outdoor_terrace` |
+| `terrace table` | A1 | furniture | 0 | `terrace_table` | `outdoor_terrace` |
+| `parasol` | A1 | structure | 0 | `terrace_umbrella` | `outdoor_terrace` |
+| `cake` | A1 | food/dessert | 8 | `dessert_cake` | `outdoor_terrace` |
 | `waiter` | A1 | occupation | 0 | `cutlery_set` | `restaurant` |
 | `customer` | A1 | role | 0 | `menu_card` | `cafe` |
 

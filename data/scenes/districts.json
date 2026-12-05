@@ -2,7 +2,7 @@
   "town_entrance": {
     "id": "town_entrance",
     "district": "City Centre",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏙️",
     "weather": "clear",
     "music": "nature",
@@ -270,7 +270,7 @@
   "cosylanguages_hq": {
     "id": "cosylanguages_hq",
     "district": "Education Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏫",
     "weather": "clear",
     "music": "piano",
@@ -419,7 +419,7 @@
   "reception": {
     "id": "reception",
     "district": "Education Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "💁",
     "weather": "clear",
     "music": "cafe",
@@ -709,7 +709,7 @@
   "hallway": {
     "id": "hallway",
     "district": "Residential District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🚶",
     "weather": "clear",
     "music": "piano",
@@ -856,7 +856,7 @@
   "apartment_entrance": {
     "id": "apartment_entrance",
     "district": "Residential District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🚪",
     "weather": "clear",
     "music": "piano",
@@ -1102,7 +1102,7 @@
   "apartment_living": {
     "id": "apartment_living",
     "district": "Residential District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🛋️",
     "weather": "clear",
     "music": "piano",
@@ -1316,7 +1316,7 @@
   "apartment_kitchen": {
     "id": "apartment_kitchen",
     "district": "Residential District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🍳",
     "weather": "clear",
     "music": "cafe",
@@ -1477,7 +1477,7 @@
   "apartment_bedroom": {
     "id": "apartment_bedroom",
     "district": "Residential District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🛏️",
     "weather": "clear",
     "music": "piano",
@@ -1681,7 +1681,7 @@
   "apartment_bathroom": {
     "id": "apartment_bathroom",
     "district": "Residential District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🛁",
     "weather": "clear",
     "music": "rain",
@@ -1814,7 +1814,7 @@
   "apartment_balcony": {
     "id": "apartment_balcony",
     "district": "Residential District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🌿",
     "weather": "clear",
     "music": "nature",
@@ -2192,7 +2192,7 @@
   "town_square": {
     "id": "town_square",
     "district": "City Centre",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏛️",
     "weather": "rain",
     "music": "nature",
@@ -2382,7 +2382,7 @@
   "bakery": {
     "id": "bakery",
     "district": "City Centre",
-    "level": "A0",
+    "level": "A1",
     "icon": "🥖",
     "weather": "clear",
     "music": "piano",
@@ -2506,7 +2506,7 @@
   "pharmacy": {
     "id": "pharmacy",
     "district": "City Centre",
-    "level": "A0",
+    "level": "A1",
     "icon": "💊",
     "weather": "clear",
     "music": "piano",
@@ -2662,7 +2662,7 @@
   "crosswalk": {
     "id": "crosswalk",
     "district": "City Centre",
-    "level": "A0",
+    "level": "A1",
     "icon": "🚸",
     "weather": "clear",
     "music": "nature",
@@ -2793,7 +2793,7 @@
   "post_office": {
     "id": "post_office",
     "district": "City Centre",
-    "level": "A0",
+    "level": "A1",
     "icon": "📮",
     "weather": "clear",
     "music": "piano",
@@ -2935,7 +2935,7 @@
   "supermarket": {
     "id": "supermarket",
     "district": "Market District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🛒",
     "weather": "clear",
     "music": "cafe",
@@ -3079,7 +3079,7 @@
   "fruit_market": {
     "id": "fruit_market",
     "district": "Market District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🍎",
     "weather": "clear",
     "music": "nature",
@@ -3223,7 +3223,7 @@
   "clothing_store": {
     "id": "clothing_store",
     "district": "Market District",
-    "level": "A0",
+    "level": "A1",
     "icon": "👕",
     "weather": "clear",
     "music": "piano",
@@ -3359,7 +3359,7 @@
   "bookshop": {
     "id": "bookshop",
     "district": "Market District",
-    "level": "A0",
+    "level": "A1",
     "icon": "📚",
     "weather": "clear",
     "music": "piano",
@@ -3495,7 +3495,7 @@
   "flower_shop": {
     "id": "flower_shop",
     "district": "Market District",
-    "level": "A0",
+    "level": "A1",
     "icon": "💐",
     "weather": "clear",
     "music": "nature",
@@ -3631,7 +3631,7 @@
   "airport": {
     "id": "airport",
     "district": "Transport Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "✈️",
     "weather": "clear",
     "music": "nature",
@@ -3812,7 +3812,7 @@
   "bus_station": {
     "id": "bus_station",
     "district": "Transport Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🚌",
     "weather": "clear",
     "music": "nature",
@@ -3940,7 +3940,7 @@
   "hotel": {
     "id": "hotel",
     "district": "Travel Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏨",
     "weather": "clear",
     "music": "piano",
@@ -4112,7 +4112,7 @@
   "hostel": {
     "id": "hostel",
     "district": "Travel Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🛏️",
     "weather": "clear",
     "music": "cafe",
@@ -4249,7 +4249,7 @@
   "beach": {
     "id": "beach",
     "district": "Coastal Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏖️",
     "weather": "clear",
     "music": "nature",
@@ -4505,7 +4505,7 @@
   "camping_site": {
     "id": "camping_site",
     "district": "Mountain Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "⛺",
     "weather": "clear",
     "music": "nature",
@@ -4633,7 +4633,7 @@
   "harbor": {
     "id": "harbor",
     "district": "Coastal Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "⚓",
     "weather": "clear",
     "music": "nature",
@@ -4760,7 +4760,7 @@
   "hospital": {
     "id": "hospital",
     "district": "Health Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏥",
     "weather": "clear",
     "music": "piano",
@@ -4896,7 +4896,7 @@
   "doctor_office": {
     "id": "doctor_office",
     "district": "Health Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🩺",
     "weather": "clear",
     "music": "piano",
@@ -5032,7 +5032,7 @@
   "dentist": {
     "id": "dentist",
     "district": "Health Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🦷",
     "weather": "clear",
     "music": "piano",
@@ -5160,7 +5160,7 @@
   "swimming_pool": {
     "id": "swimming_pool",
     "district": "Sports Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏊",
     "weather": "clear",
     "music": "nature",
@@ -5279,7 +5279,7 @@
   "football_field": {
     "id": "football_field",
     "district": "Sports Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "⚽",
     "weather": "clear",
     "music": "nature",
@@ -5398,7 +5398,7 @@
   "basketball_court": {
     "id": "basketball_court",
     "district": "Sports Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏀",
     "weather": "clear",
     "music": "nature",
@@ -5517,7 +5517,7 @@
   "yoga_studio": {
     "id": "yoga_studio",
     "district": "Sports Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🧘",
     "weather": "clear",
     "music": "nature",
@@ -5635,7 +5635,7 @@
   "forest": {
     "id": "forest",
     "district": "Nature Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🌲",
     "weather": "clear",
     "music": "nature",
@@ -5764,7 +5764,7 @@
   "lake": {
     "id": "lake",
     "district": "Nature Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏞️",
     "weather": "clear",
     "music": "nature",
@@ -5893,7 +5893,7 @@
   "camping_area": {
     "id": "camping_area",
     "district": "Nature Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "⛺",
     "weather": "clear",
     "music": "nature",
@@ -6021,7 +6021,7 @@
   "farm": {
     "id": "farm",
     "district": "Nature Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🚜",
     "weather": "clear",
     "music": "nature",
@@ -6168,7 +6168,7 @@
   "stable": {
     "id": "stable",
     "district": "Nature Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🐴",
     "weather": "clear",
     "music": "nature",
@@ -6296,7 +6296,7 @@
   "vegetable_garden": {
     "id": "vegetable_garden",
     "district": "Nature Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🥕",
     "weather": "clear",
     "music": "nature",
@@ -6424,7 +6424,7 @@
   "flower_garden": {
     "id": "flower_garden",
     "district": "Nature Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🌷",
     "weather": "clear",
     "music": "nature",
@@ -6689,7 +6689,7 @@
   "hiking_trail": {
     "id": "hiking_trail",
     "district": "Nature Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🥾",
     "weather": "clear",
     "music": "nature",
@@ -6945,7 +6945,7 @@
   "museum": {
     "id": "museum",
     "district": "Civic Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏛️",
     "weather": "clear",
     "music": "piano",
@@ -7081,7 +7081,7 @@
   "cinema": {
     "id": "cinema",
     "district": "Civic Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🎬",
     "weather": "clear",
     "music": "piano",
@@ -7353,7 +7353,7 @@
   "train_station": {
     "id": "train_station",
     "district": "Transport Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🚆",
     "weather": "clear",
     "music": "nature",
@@ -7633,7 +7633,7 @@
   "tourist_office": {
     "id": "tourist_office",
     "district": "Civic Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🗺️",
     "weather": "clear",
     "music": "piano",
@@ -7796,7 +7796,7 @@
   "bridge": {
     "id": "bridge",
     "district": "River District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🌉",
     "weather": "clear",
     "music": "nature",
@@ -7924,7 +7924,7 @@
   "river_walk": {
     "id": "river_walk",
     "district": "River District",
-    "level": "A0",
+    "level": "A1",
     "icon": "🌊",
     "weather": "clear",
     "music": "nature",
@@ -8061,7 +8061,7 @@
   "public_square": {
     "id": "public_square",
     "district": "Civic Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏛️",
     "weather": "clear",
     "music": "nature",
@@ -8199,7 +8199,7 @@
   "school": {
     "id": "school",
     "district": "Education Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏫",
     "weather": "clear",
     "music": "piano",
@@ -8341,7 +8341,7 @@
   "school_library": {
     "id": "school_library",
     "district": "Education Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "📚",
     "weather": "clear",
     "music": "piano",
@@ -8486,7 +8486,7 @@
   "computer_lab": {
     "id": "computer_lab",
     "district": "Education Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "💻",
     "weather": "clear",
     "music": "piano",
@@ -8750,7 +8750,7 @@
   "language_classroom": {
     "id": "language_classroom",
     "district": "Education Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🗣️",
     "weather": "clear",
     "music": "piano",
@@ -9023,7 +9023,7 @@
   "gymnasium": {
     "id": "gymnasium",
     "district": "Education Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏀",
     "weather": "clear",
     "music": "nature",
@@ -9151,7 +9151,7 @@
   "teacher_office": {
     "id": "teacher_office",
     "district": "Education Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "👩‍🏫",
     "weather": "clear",
     "music": "piano",
@@ -9602,7 +9602,7 @@
   "community_garden": {
     "id": "community_garden",
     "district": "Community Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🌱",
     "weather": "clear",
     "music": "nature",
@@ -9730,7 +9730,7 @@
   "picnic_area": {
     "id": "picnic_area",
     "district": "Community Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🧺",
     "weather": "clear",
     "music": "nature",
@@ -9849,7 +9849,7 @@
   "playground": {
     "id": "playground",
     "district": "Community Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🛝",
     "weather": "clear",
     "music": "nature",
@@ -9968,7 +9968,7 @@
   "conversation_corner": {
     "id": "conversation_corner",
     "district": "Community Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "💬",
     "weather": "clear",
     "music": "piano",
@@ -10119,7 +10119,7 @@
   "community_center": {
     "id": "community_center",
     "district": "Community Quarter",
-    "level": "A0",
+    "level": "A1",
     "icon": "🏛️",
     "weather": "clear",
     "music": "piano",
@@ -10266,7 +10266,7 @@
   "restaurant": {
     "id": "restaurant",
     "district": "City Centre",
-    "level": "A0",
+    "level": "A1",
     "icon": "🍽️",
     "weather": "clear",
     "music": "cafe",
@@ -10423,7 +10423,7 @@
   "cafe": {
     "id": "cafe",
     "district": "City Centre",
-    "level": "A0",
+    "level": "A1",
     "icon": "☕",
     "weather": "clear",
     "music": "cafe",
@@ -10570,7 +10570,7 @@
   "outdoor_terrace": {
     "id": "outdoor_terrace",
     "district": "City Centre",
-    "level": "A0",
+    "level": "A1",
     "icon": "⛱️",
     "weather": "clear",
     "music": "cafe",

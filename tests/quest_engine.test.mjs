@@ -77,7 +77,7 @@ test('Pedagogical data - quest and dialogue references resolve', () => {
     const sceneIds = new Set(Object.keys(scenes));
 
     for (const quest of quests) {
-        assert.ok(['A0', 'A1'].includes(quest.difficulty), `${quest.id} exceeds the A0-A1 quest scope`);
+        assert.ok(['A1', 'A1'].includes(quest.difficulty), `${quest.id} exceeds the A1 quest scope`);
         for (const objective of quest.objectives || []) {
             for (const objectId of objective.targetObjects || []) {
                 assert.ok(objects[objectId], `${quest.id} references missing object ${objectId}`);

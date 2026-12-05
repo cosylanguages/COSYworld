@@ -9,7 +9,7 @@ This document establishes the official synchronization policy and authority hier
 To prevent data divergence, duplicate maintenance, and drift across ecosystem repositories:
 
 1. **Vocabulary Canon Authority**:
-   - `vocabulary/_canonical/en/A0-A1_master.json` in **COSYlanguages** is the **sole writable master copy** of the A0-A1 English vocabulary canon for the entire COSY ecosystem.
+   - `vocabulary/_canonical/en/A1_master.json` in **COSYdata** is the **sole writable master copy** of the A1 English vocabulary canon for the entire COSY ecosystem.
 2. **Curriculum Canon Authority**:
    - `curriculum/en/general/*.json` (e.g., `A1.json`, `A2.json`, etc.) in **COSYlanguages** is the **sole writable master copy** of general-course curriculum data for the entire COSY ecosystem.
 3. **Read-Only Mirror Requirement**:
@@ -28,8 +28,8 @@ A standalone checker tool is provided in `scripts/check-canon-drift.mjs` to dete
 ### Running the Checker
 
 ```bash
-# Audit a vocabulary mirror against vocabulary/_canonical/en/A0-A1_master.json
-node scripts/check-canon-drift.mjs path/to/mirror_A0-A1_master.json
+# Audit a vocabulary mirror against vocabulary/_canonical/en/A1_master.json
+node scripts/check-canon-drift.mjs path/to/mirror_A1_master.json
 
 # Audit a curriculum mirror against curriculum/en/general/A1.json
 node scripts/check-canon-drift.mjs path/to/mirror_A1.json
@@ -61,7 +61,7 @@ The following companion note must be added manually to the READMEs of downstream
 
 ```markdown
 > ⚠️ **Read-Only Mirror Notice**:
-> The vocabulary datasets (`A0-A1_master.json`) and general curriculum files (`A1.json` - `C2.json`) in this repository are **read-only mirrors** synced from [COSYlanguages](https://github.com/cosylanguages/COSYlanguages).
+> The vocabulary datasets (`A1_master.json`) and general curriculum files (`A1.json` - `C2.json`) in this repository are **read-only mirrors** synced from [COSYlanguages](https://github.com/cosylanguages/COSYlanguages).
 > 
 > **Do not edit these dataset files directly in this repository.** Proposed changes (word additions, definition edits, lesson adjustments) must be submitted as an Issue or PR to [COSYlanguages](https://github.com/cosylanguages/COSYlanguages) referencing the specific word or lesson ID. See `CANON_SOURCE_OF_TRUTH.md` in `COSYlanguages` for details.
 ```

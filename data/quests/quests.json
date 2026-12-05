@@ -6,7 +6,7 @@
     "type": "exploration",
     "title": "🚶 Follow James York",
     "description": "Follow James York from the Town Entrance to COSYlanguages Headquarters.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "james_york",
     "requirements": {
       "level": 1,
@@ -75,7 +75,7 @@
     "type": "exploration",
     "title": "💁 Meet the Receptionist",
     "description": "Enter the Reception area and approach the receptionist.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "receptionist",
     "requirements": {
       "prerequisiteQuest": "q_ch1_follow_james",
@@ -144,7 +144,7 @@
     "type": "conversation",
     "title": "💬 Complete Your First Dialogue",
     "description": "Introduce yourself and say your name to the receptionist.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "receptionist",
     "requirements": {
       "prerequisiteQuest": "q_ch1_meet_receptionist",
@@ -217,7 +217,7 @@
     "type": "collect",
     "title": "🔑 Pick Up Your Key",
     "description": "Pick up your apartment key from the reception desk.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "receptionist",
     "requirements": {
       "prerequisiteQuest": "q_ch1_first_dialogue",
@@ -291,7 +291,7 @@
     "type": "exploration",
     "title": "🚪 Open Your Apartment",
     "description": "Walk through the hallway to your apartment door and unlock it.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "james_york",
     "requirements": {
       "prerequisiteQuest": "q_ch1_pick_up_key",
@@ -362,7 +362,7 @@
     "type": "exploration",
     "title": "🏠 Explore Every Room",
     "description": "Explore all five rooms in your apartment: Living room, Kitchen, Bedroom, Bathroom, and Balcony.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "james_york",
     "requirements": {
       "prerequisiteQuest": "q_ch1_open_apartment",
@@ -435,7 +435,7 @@
     "type": "collect",
     "title": "🔍 Find and Interact with Objects",
     "description": "Find and interact with household objects and electronics across your apartment.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "james_york",
     "requirements": {
       "prerequisiteQuest": "q_ch2_explore_rooms",
@@ -515,7 +515,7 @@
     "type": "conversation",
     "title": "🧹 Help James Organize the Apartment",
     "description": "Talk to James York and help him arrange and organize the apartment.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "james_york",
     "requirements": {
       "prerequisiteQuest": "q_ch2_interact_objects",
@@ -590,7 +590,7 @@
     "type": "collect",
     "title": "🪑 Unlock Furniture Vocabulary",
     "description": "Inspect all furniture items to master furniture, numbers, and demonstratives.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "james_york",
     "requirements": {
       "prerequisiteQuest": "q_ch2_organize_apartment",
@@ -951,7 +951,7 @@
     "type": "exploration",
     "title": "🛋️ Apartment Exploration",
     "description": "Explore the Apartment Living Room and discover its surroundings.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "james_york",
     "requirements": {
       "level": 1,
@@ -1016,7 +1016,7 @@
     "type": "collect",
     "title": "🔑 Find the Table Key",
     "description": "Inspect and collect the Key on the coffee table.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "james_york",
     "requirements": {
       "prerequisiteQuest": "q_explore_living",
@@ -1086,7 +1086,7 @@
     "type": "grammar",
     "title": "🧩 Master Imperatives",
     "description": "Complete the 'Greetings & Imperative Actions' grammar exercise.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "james_york",
     "requirements": {
       "prerequisiteQuest": "q_collect_key",
@@ -1153,7 +1153,7 @@
     "type": "photograph",
     "title": "📸 Photograph the Clock Tower",
     "description": "Snap a photo inspection of the historic Clock Tower in Town Square.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "ella_bronx",
     "requirements": {
       "level": 1,
@@ -1222,7 +1222,7 @@
     "type": "conversation",
     "title": "💬 Meet Ella Bronx",
     "description": "Have a conversation with Ella Bronx in the Town Square.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "ella_bronx",
     "requirements": {
       "level": 1,
@@ -1286,7 +1286,7 @@
     "type": "pronunciation",
     "title": "🗣️ Speech Articulation Clinic",
     "description": "Practice aloud speech repetition with Ella Bronx.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "ella_bronx",
     "requirements": {
       "prerequisiteQuest": "q_convo_ella",
@@ -2481,7 +2481,7 @@
     "type": "listening",
     "title": "👂 Listen to Ambient Sounds",
     "description": "Listen to the natural fountain speech in Town Square.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "NPC": "ella_bronx",
     "requirements": {
       "level": 1,

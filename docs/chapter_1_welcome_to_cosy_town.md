@@ -64,23 +64,23 @@ Branching dialogue trees for Chapter 1 are stored as JSON files under `data/dial
 
 | Word | CEFR | Category | Hotspot Object | Scene Location |
 | --- | --- | --- | --- | --- |
-| `hello` | A0 | social | `welcome_sign` | `town_entrance` |
-| `goodbye` | A0 | social | `goodbye_sign` | `town_entrance` |
-| `yes` | A0 | social | `yes_nod_card` | `reception` |
-| `no` | A0 | social | `no_sign` | `reception` |
-| `please` | A0 | social | `reception_desk` | `reception` |
-| `thank you` | A0 | social | `thank_you_banner` | `reception` |
-| `name` | A0 | identity | `name_tag` | `reception` |
-| `I` | A0 | pronoun | `i_badge` | `cosylanguages_hq` |
-| `you` | A0 | pronoun | `you_badge` | `reception` |
-| `man` | A0 | people | `man_guide_sign` | `town_entrance` |
-| `woman` | A0 | people | `woman_reception_sign` | `reception` |
-| `friend` | A0 | people | `cat`, `dog` | `town_entrance` |
-| `teacher` | A0 | people | `teacher_desk` | `cosylanguages_hq` |
-| `door` | A0 | furniture/structure | `apartment_door` | `apartment_entrance` |
-| `key` | A0 | tools/item | `apartment_key` | `reception` |
-| `house` | A0 | places | `welcome_arch` | `town_entrance` |
-| `home` | A0 | places | `home_mat` | `apartment_entrance` |
+| `hello` | A1 | social | `welcome_sign` | `town_entrance` |
+| `goodbye` | A1 | social | `goodbye_sign` | `town_entrance` |
+| `yes` | A1 | social | `yes_nod_card` | `reception` |
+| `no` | A1 | social | `no_sign` | `reception` |
+| `please` | A1 | social | `reception_desk` | `reception` |
+| `thank you` | A1 | social | `thank_you_banner` | `reception` |
+| `name` | A1 | identity | `name_tag` | `reception` |
+| `I` | A1 | pronoun | `i_badge` | `cosylanguages_hq` |
+| `you` | A1 | pronoun | `you_badge` | `reception` |
+| `man` | A1 | people | `man_guide_sign` | `town_entrance` |
+| `woman` | A1 | people | `woman_reception_sign` | `reception` |
+| `friend` | A1 | people | `cat`, `dog` | `town_entrance` |
+| `teacher` | A1 | people | `teacher_desk` | `cosylanguages_hq` |
+| `door` | A1 | furniture/structure | `apartment_door` | `apartment_entrance` |
+| `key` | A1 | tools/item | `apartment_key` | `reception` |
+| `house` | A1 | places | `welcome_arch` | `town_entrance` |
+| `home` | A1 | places | `home_mat` | `apartment_entrance` |
 
 ---
 

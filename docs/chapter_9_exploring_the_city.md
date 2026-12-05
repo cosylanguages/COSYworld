@@ -65,13 +65,13 @@ Branching dialogue trees for Chapter 9 are stored as JSON files under `data/dial
 
 | Word / Term | CEFR | Category | Price (Coins) | Hotspot Object | Scene Location |
 | --- | --- | --- | --- | --- | --- |
-| `museum ticket` | A0 | item/ticket | 15 | `museum_ticket` | `museum` |
-| `statue` | A0 | structure/art | 0 | `sculpture_statue` | `museum` |
-| `cinema ticket` | A0 | item/ticket | 12 | `cinema_ticket` | `cinema` |
-| `movie poster` | A0 | structure/art | 0 | `movie_poster` | `cinema` |
-| `town archive` | A0 | item/history | 0 | `town_archive_book` | `town_hall` |
-| `train ticket` | A0 | item/travel | 20 | `train_ticket` | `train_station` |
-| `timetable board` | A0 | structure/travel | 0 | `train_schedule_board` | `train_station` |
+| `museum ticket` | A1 | item/ticket | 15 | `museum_ticket` | `museum` |
+| `statue` | A1 | structure/art | 0 | `sculpture_statue` | `museum` |
+| `cinema ticket` | A1 | item/ticket | 12 | `cinema_ticket` | `cinema` |
+| `movie poster` | A1 | structure/art | 0 | `movie_poster` | `cinema` |
+| `town archive` | A1 | item/history | 0 | `town_archive_book` | `town_hall` |
+| `train ticket` | A1 | item/travel | 20 | `train_ticket` | `train_station` |
+| `timetable board` | A1 | structure/travel | 0 | `train_schedule_board` | `train_station` |
 
 ---
 

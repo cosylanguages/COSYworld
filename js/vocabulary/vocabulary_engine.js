@@ -49,7 +49,7 @@ export class VocabularyEngine {
         return {
             id: raw.id || key,
             word: raw.word || key.replace(/^vocab_/, ''),
-            cefr: raw.cefr || raw.difficulty || 'A0',
+            cefr: raw.cefr || raw.difficulty || 'A1',
             category: raw.category || 'general',
             scene: raw.scene || (raw.relatedScenes ? raw.relatedScenes[0] : 'general'),
             audio: raw.audio || `${raw.id || key}.mp3`,

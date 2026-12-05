@@ -2,7 +2,7 @@
   {
     "id": "gt_to_be",
     "title": "Verb 'To Be' (Identity & State) 👤",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "rule": "The verb 'to be' connects a subject to a name, identity, or state. [Subject] + [am/is/are] + [Name/Noun].",
     "examples": [
       {
@@ -48,7 +48,7 @@
   {
     "id": "gt_personal_pronouns",
     "title": "Personal Pronouns (I / You / He / She) 👥",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "rule": "Personal pronouns replace specific nouns to refer to speakers, listeners, or others. Example: 'I', 'You'.",
     "examples": [
       {
@@ -94,7 +94,7 @@
   {
     "id": "gt_this_is",
     "title": "Demonstrative 'This is' 👈",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "rule": "Use 'This is' to introduce people, places, or objects close to you. [This is] + [a/an/my] + [Noun].",
     "examples": [
       {
@@ -140,7 +140,7 @@
   {
     "id": "gt_my_your",
     "title": "Possessive Adjectives (My / Your) 🔑",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "rule": "Possessives show ownership or relationship. [My/Your] + [Noun]. Example: 'My name', 'Your key'.",
     "examples": [
       {
@@ -186,7 +186,7 @@
   {
     "id": "gt_articles",
     "title": "Indefinite Articles (A / An) 🚪",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "rule": "Use 'a' before consonant sounds and 'an' before vowel sounds for singular countable nouns. [a/an] + [Noun].",
     "examples": [
       {
@@ -232,7 +232,7 @@
   {
     "id": "gt_greetings",
     "title": "Greetings & Imperative Actions 👋",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "rule": "Imperative Actions: Use base verb forms directly to express direct actions or commands ([Verb] + [Object]). Example: 'Open the door'. Greetings combine an opening word with an action.",
     "examples": [
       {
@@ -308,7 +308,7 @@
   {
     "id": "gt_there_is",
     "title": "Existential Placement & Identification (There is) 🛋️",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "rule": "Use 'There is' (+ singular noun) to point out the presence of one item. Pattern: [There is] + [a/an] + [Noun].",
     "examples": [
       {
@@ -354,7 +354,7 @@
   {
     "id": "gt_there_are",
     "title": "Plural Existential Placement (There are) 📚",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "rule": "Use 'There are' (+ plural noun/number) to point out multiple items. Pattern: [There are] + [Number/Plural Noun].",
     "examples": [
       {
@@ -400,7 +400,7 @@
   {
     "id": "gt_this",
     "title": "Demonstrative Pronoun 'This' 👈",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "rule": "Use 'This' for a singular item close to the speaker. Pattern: [This] + [is] + [a/an/my] + [Noun].",
     "examples": [
       {
@@ -446,7 +446,7 @@
   {
     "id": "gt_that",
     "title": "Demonstrative Pronoun 'That' 👉",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "rule": "Use 'That' for a singular item at a distance. Pattern: [That] + [is] + [a/an/your] + [Noun].",
     "examples": [
       {

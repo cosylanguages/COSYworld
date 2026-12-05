@@ -9,7 +9,7 @@ test('VocabularyEngine - registers and normalizes monolingual vocabulary databas
         apple: {
             id: 'apple',
             word: 'apple',
-            cefr: 'A0',
+            cefr: 'A1',
             category: 'food',
             scene: 'kitchen',
             examples: ['I eat an apple.'],
@@ -21,7 +21,7 @@ test('VocabularyEngine - registers and normalizes monolingual vocabulary databas
     const entry = engine.getEntry('apple');
     assert.ok(entry);
     assert.equal(entry.word, 'apple');
-    assert.equal(entry.cefr, 'A0');
+    assert.equal(entry.cefr, 'A1');
     assert.equal(entry.category, 'food');
     assert.deepEqual(entry.examples, ['I eat an apple.']);
     assert.equal(entry.translations, undefined);

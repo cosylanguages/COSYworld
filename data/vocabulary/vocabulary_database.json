@@ -2,7 +2,7 @@
   "apple": {
     "id": "apple",
     "word": "apple",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "food",
     "scene": "apartment_kitchen",
     "audio": "apple.mp3",
@@ -25,7 +25,7 @@
   "vocab_door": {
     "id": "vocab_door",
     "word": "door",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "furniture",
     "scene": "apartment_living",
     "audio": "door.mp3",
@@ -48,7 +48,7 @@
   "vocab_key": {
     "id": "vocab_key",
     "word": "key",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "tools",
     "scene": "apartment_living",
     "audio": "key.mp3",
@@ -71,7 +71,7 @@
   "vocab_sofa": {
     "id": "vocab_sofa",
     "word": "sofa",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "furniture",
     "scene": "apartment_living",
     "audio": "sofa.mp3",
@@ -94,7 +94,7 @@
   "vocab_cup": {
     "id": "vocab_cup",
     "word": "cup",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "kitchenware",
     "scene": "apartment_kitchen",
     "audio": "cup.mp3",
@@ -117,7 +117,7 @@
   "vocab_coffee": {
     "id": "vocab_coffee",
     "word": "coffee",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "drink",
     "scene": "cafe",
     "audio": "coffee.mp3",
@@ -140,7 +140,7 @@
   "vocab_bread": {
     "id": "vocab_bread",
     "word": "bread",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "food",
     "scene": "bakery",
     "audio": "bread.mp3",
@@ -163,7 +163,7 @@
   "vocab_hello": {
     "id": "vocab_hello",
     "word": "hello",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "social",
     "scene": "town_entrance",
     "audio": "hello.mp3",
@@ -175,7 +175,7 @@
   "vocab_goodbye": {
     "id": "vocab_goodbye",
     "word": "goodbye",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "social",
     "scene": "town_entrance",
     "audio": "goodbye.mp3",
@@ -187,7 +187,7 @@
   "vocab_yes": {
     "id": "vocab_yes",
     "word": "yes",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "social",
     "scene": "reception",
     "audio": "yes.mp3",
@@ -199,7 +199,7 @@
   "vocab_no": {
     "id": "vocab_no",
     "word": "no",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "social",
     "scene": "reception",
     "audio": "no.mp3",
@@ -211,7 +211,7 @@
   "vocab_please": {
     "id": "vocab_please",
     "word": "please",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "social",
     "scene": "reception",
     "audio": "please.mp3",
@@ -223,7 +223,7 @@
   "vocab_thank_you": {
     "id": "vocab_thank_you",
     "word": "thank you",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "social",
     "scene": "reception",
     "audio": "thank_you.mp3",
@@ -235,7 +235,7 @@
   "vocab_name": {
     "id": "vocab_name",
     "word": "name",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "identity",
     "scene": "reception",
     "audio": "name.mp3",
@@ -247,7 +247,7 @@
   "vocab_i": {
     "id": "vocab_i",
     "word": "I",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "pronoun",
     "scene": "reception",
     "audio": "i.mp3",
@@ -259,7 +259,7 @@
   "vocab_you": {
     "id": "vocab_you",
     "word": "you",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "pronoun",
     "scene": "reception",
     "audio": "you.mp3",
@@ -271,7 +271,7 @@
   "vocab_man": {
     "id": "vocab_man",
     "word": "man",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "people",
     "scene": "town_entrance",
     "audio": "man.mp3",
@@ -283,7 +283,7 @@
   "vocab_woman": {
     "id": "vocab_woman",
     "word": "woman",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "people",
     "scene": "reception",
     "audio": "woman.mp3",
@@ -295,7 +295,7 @@
   "vocab_friend": {
     "id": "vocab_friend",
     "word": "friend",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "people",
     "scene": "town_entrance",
     "audio": "friend.mp3",
@@ -307,7 +307,7 @@
   "vocab_teacher": {
     "id": "vocab_teacher",
     "word": "teacher",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "people",
     "scene": "cosylanguages_hq",
     "audio": "teacher.mp3",
@@ -319,7 +319,7 @@
   "vocab_house": {
     "id": "vocab_house",
     "word": "house",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "places",
     "scene": "town_entrance",
     "audio": "house.mp3",
@@ -331,7 +331,7 @@
   "vocab_home": {
     "id": "vocab_home",
     "word": "home",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "places",
     "scene": "apartment_entrance",
     "audio": "home.mp3",
@@ -343,7 +343,7 @@
   "vocab_living_room": {
     "id": "vocab_living_room",
     "word": "living room",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "rooms",
     "scene": "apartment_living",
     "audio": "living_room.mp3",
@@ -355,7 +355,7 @@
   "vocab_kitchen": {
     "id": "vocab_kitchen",
     "word": "kitchen",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "rooms",
     "scene": "apartment_kitchen",
     "audio": "kitchen.mp3",
@@ -367,7 +367,7 @@
   "vocab_bedroom": {
     "id": "vocab_bedroom",
     "word": "bedroom",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "rooms",
     "scene": "apartment_bedroom",
     "audio": "bedroom.mp3",
@@ -379,7 +379,7 @@
   "vocab_bathroom": {
     "id": "vocab_bathroom",
     "word": "bathroom",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "rooms",
     "scene": "apartment_bathroom",
     "audio": "bathroom.mp3",
@@ -391,7 +391,7 @@
   "vocab_balcony": {
     "id": "vocab_balcony",
     "word": "balcony",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "rooms",
     "scene": "apartment_balcony",
     "audio": "balcony.mp3",
@@ -403,7 +403,7 @@
   "vocab_table": {
     "id": "vocab_table",
     "word": "table",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "furniture",
     "scene": "apartment_living",
     "audio": "table.mp3",
@@ -415,7 +415,7 @@
   "vocab_chair": {
     "id": "vocab_chair",
     "word": "chair",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "furniture",
     "scene": "apartment_balcony",
     "audio": "chair.mp3",
@@ -427,7 +427,7 @@
   "vocab_bed": {
     "id": "vocab_bed",
     "word": "bed",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "furniture",
     "scene": "apartment_bedroom",
     "audio": "bed.mp3",
@@ -439,7 +439,7 @@
   "vocab_desk": {
     "id": "vocab_desk",
     "word": "desk",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "furniture",
     "scene": "apartment_bedroom",
     "audio": "desk.mp3",
@@ -451,7 +451,7 @@
   "vocab_tv": {
     "id": "vocab_tv",
     "word": "television",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "electronics",
     "scene": "apartment_living",
     "audio": "television.mp3",
@@ -463,7 +463,7 @@
   "vocab_lamp": {
     "id": "vocab_lamp",
     "word": "lamp",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "electronics",
     "scene": "apartment_living",
     "audio": "lamp.mp3",
@@ -475,7 +475,7 @@
   "vocab_fridge": {
     "id": "vocab_fridge",
     "word": "fridge",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "electronics",
     "scene": "apartment_kitchen",
     "audio": "fridge.mp3",
@@ -487,7 +487,7 @@
   "vocab_kettle": {
     "id": "vocab_kettle",
     "word": "kettle",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "electronics",
     "scene": "apartment_kitchen",
     "audio": "kettle.mp3",
@@ -499,7 +499,7 @@
   "vocab_towel": {
     "id": "vocab_towel",
     "word": "towel",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "household",
     "scene": "apartment_bathroom",
     "audio": "towel.mp3",
@@ -511,7 +511,7 @@
   "vocab_soap": {
     "id": "vocab_soap",
     "word": "soap",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "household",
     "scene": "apartment_bathroom",
     "audio": "soap.mp3",
@@ -523,7 +523,7 @@
   "vocab_red": {
     "id": "vocab_red",
     "word": "red",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "colors",
     "scene": "apartment_living",
     "audio": "red.mp3",
@@ -535,7 +535,7 @@
   "vocab_blue": {
     "id": "vocab_blue",
     "word": "blue",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "colors",
     "scene": "apartment_bedroom",
     "audio": "blue.mp3",
@@ -547,7 +547,7 @@
   "vocab_green": {
     "id": "vocab_green",
     "word": "green",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "colors",
     "scene": "apartment_balcony",
     "audio": "green.mp3",
@@ -559,7 +559,7 @@
   "vocab_yellow": {
     "id": "vocab_yellow",
     "word": "yellow",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "colors",
     "scene": "apartment_living",
     "audio": "yellow.mp3",
@@ -571,7 +571,7 @@
   "vocab_white": {
     "id": "vocab_white",
     "word": "white",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "colors",
     "scene": "apartment_bathroom",
     "audio": "white.mp3",
@@ -583,7 +583,7 @@
   "vocab_black": {
     "id": "vocab_black",
     "word": "black",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "colors",
     "scene": "apartment_living",
     "audio": "black.mp3",
@@ -595,7 +595,7 @@
   "vocab_one": {
     "id": "vocab_one",
     "word": "one",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "numbers",
     "scene": "apartment_living",
     "audio": "one.mp3",
@@ -607,7 +607,7 @@
   "vocab_two": {
     "id": "vocab_two",
     "word": "two",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "numbers",
     "scene": "apartment_bedroom",
     "audio": "two.mp3",
@@ -619,7 +619,7 @@
   "vocab_three": {
     "id": "vocab_three",
     "word": "three",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "numbers",
     "scene": "apartment_kitchen",
     "audio": "three.mp3",
@@ -631,7 +631,7 @@
   "vocab_four": {
     "id": "vocab_four",
     "word": "four",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "numbers",
     "scene": "apartment_living",
     "audio": "four.mp3",
@@ -643,7 +643,7 @@
   "vocab_five": {
     "id": "vocab_five",
     "word": "five",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "numbers",
     "scene": "apartment_living",
     "audio": "five.mp3",
@@ -655,7 +655,7 @@
   "vocab_wake_up": {
     "id": "vocab_wake_up",
     "word": "wake up",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "actions",
     "scene": "apartment_bedroom",
     "audio": "wake_up.mp3",
@@ -667,7 +667,7 @@
   "vocab_brush": {
     "id": "vocab_brush",
     "word": "brush",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "actions",
     "scene": "apartment_bathroom",
     "audio": "brush.mp3",
@@ -679,7 +679,7 @@
   "vocab_wash": {
     "id": "vocab_wash",
     "word": "wash",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "actions",
     "scene": "apartment_bathroom",
     "audio": "wash.mp3",
@@ -691,7 +691,7 @@
   "vocab_eat": {
     "id": "vocab_eat",
     "word": "eat",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "actions",
     "scene": "apartment_kitchen",
     "audio": "eat.mp3",
@@ -703,7 +703,7 @@
   "vocab_drink": {
     "id": "vocab_drink",
     "word": "drink",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "actions",
     "scene": "apartment_kitchen",
     "audio": "drink.mp3",
@@ -715,7 +715,7 @@
   "vocab_cook": {
     "id": "vocab_cook",
     "word": "cook",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "actions",
     "scene": "apartment_kitchen",
     "audio": "cook.mp3",
@@ -751,7 +751,7 @@
   "vocab_sleep": {
     "id": "vocab_sleep",
     "word": "sleep",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "actions",
     "scene": "apartment_bedroom",
     "audio": "sleep.mp3",
@@ -763,7 +763,7 @@
   "vocab_clock": {
     "id": "vocab_clock",
     "word": "clock",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "time",
     "scene": "apartment_bedroom",
     "audio": "clock.mp3",
@@ -775,7 +775,7 @@
   "vocab_morning": {
     "id": "vocab_morning",
     "word": "morning",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "time",
     "scene": "apartment_bedroom",
     "audio": "morning.mp3",
@@ -787,7 +787,7 @@
   "vocab_afternoon": {
     "id": "vocab_afternoon",
     "word": "afternoon",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "time",
     "scene": "street",
     "audio": "afternoon.mp3",
@@ -799,7 +799,7 @@
   "vocab_evening": {
     "id": "vocab_evening",
     "word": "evening",
-    "cefr": "A0",
+    "cefr": "A1",
     "category": "time",
     "scene": "apartment_living",
     "audio": "evening.mp3",

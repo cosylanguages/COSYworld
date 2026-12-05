@@ -61,24 +61,24 @@ Branching dialogue trees for Chapter 3 are stored as JSON files under `data/dial
 ### Routine Actions & Verbs
 | Action | CEFR | Category | Hotspot Object | Scene Location | Action Chain Next |
 | --- | --- | --- | --- | --- | --- |
-| `wake up` | A0 | actions | `wake_up` | `apartment_bedroom` | `wash` |
-| `brush` | A0 | actions | `brush` | `apartment_bathroom` | `wash` |
-| `wash` | A0 | actions | `wash` | `apartment_bathroom` | `towel` |
-| `cook` | A0 | actions | `cook` | `apartment_kitchen` | `eat` |
-| `eat` | A0 | actions | `eat` | `apartment_kitchen` | `drink` |
-| `drink` | A0 | actions | `drink` | `apartment_kitchen` | `kettle` |
-| `dress` | A0 | actions | `dress` / `coat_rack` | `apartment_entrance` | `apartment_door` |
+| `wake up` | A1 | actions | `wake_up` | `apartment_bedroom` | `wash` |
+| `brush` | A1 | actions | `brush` | `apartment_bathroom` | `wash` |
+| `wash` | A1 | actions | `wash` | `apartment_bathroom` | `towel` |
+| `cook` | A1 | actions | `cook` | `apartment_kitchen` | `eat` |
+| `eat` | A1 | actions | `eat` | `apartment_kitchen` | `drink` |
+| `drink` | A1 | actions | `drink` | `apartment_kitchen` | `kettle` |
+| `dress` | A1 | actions | `dress` / `coat_rack` | `apartment_entrance` | `apartment_door` |
 | `work` | A1 | actions | `work` | `street` | `bus_stop_sign` |
 | `study` | A1 | actions | `study` | `apartment_bedroom` | `desk` |
-| `sleep` | A0 | actions | `sleep` | `apartment_bedroom` | `bed` |
+| `sleep` | A1 | actions | `sleep` | `apartment_bedroom` | `bed` |
 
 ### Time & Frequency Vocabulary
 | Word | CEFR | Category | Hotspot Object | Scene Location |
 | --- | --- | --- | --- | --- |
-| `clock` | A0 | time | `alarm_clock`, `street_clock`, `clock` | `apartment_bedroom`, `street` |
-| `morning` | A0 | time | `morning`, `alarm_clock` | `apartment_bedroom` |
-| `afternoon` | A0 | time | `afternoon`, `street_clock` | `street` |
-| `evening` | A0 | time | `evening`, `bus_timetable_board` | `bus_stop` |
+| `clock` | A1 | time | `alarm_clock`, `street_clock`, `clock` | `apartment_bedroom`, `street` |
+| `morning` | A1 | time | `morning`, `alarm_clock` | `apartment_bedroom` |
+| `afternoon` | A1 | time | `afternoon`, `street_clock` | `street` |
+| `evening` | A1 | time | `evening`, `bus_timetable_board` | `bus_stop` |
 | `always` | A1 | frequency | `james_york`, `commuter_sam` | `street`, `bus_stop` |
 | `usually` | A1 | frequency | `james_york`, `commuter_sam` | `street`, `bus_stop` |
 | `never` | A1 | frequency | `james_york`, `commuter_sam` | `street`, `bus_stop` |

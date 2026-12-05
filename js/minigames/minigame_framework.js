@@ -12,7 +12,7 @@ export class BaseMinigame {
         this.type = config.type || 'memory';
         this.title = config.title || 'Untitled Minigame';
         this.description = config.description || '';
-        this.difficulty = config.difficulty || 'A0';
+        this.difficulty = config.difficulty || 'A1';
         this.reward = config.reward || { xp: 50 };
         this.content = config.content || {};
         this.state = 'idle'; // idle, active, completed, failed
@@ -50,7 +50,7 @@ export class MinigameFramework {
             type: minigameDef.type || 'memory',
             title: minigameDef.title || 'Language Challenge',
             description: minigameDef.description || '',
-            difficulty: minigameDef.difficulty || 'A0',
+            difficulty: minigameDef.difficulty || 'A1',
             reward: minigameDef.reward || { xp: 50 },
             content: minigameDef.content || {}
         };

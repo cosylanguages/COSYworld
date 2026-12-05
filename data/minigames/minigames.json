@@ -4,7 +4,7 @@
     "type": "scene_match",
     "title": "🖼️ Scene Matching Challenge",
     "description": "Identify which room or scene contains the coffee table and sofa.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "reward": {
       "xp": 50,
       "vocabulary": ["sofa", "coffee_table"]
@@ -20,7 +20,7 @@
     "type": "memory",
     "title": "🧠 Vocabulary Memory Match",
     "description": "Flip and match pairs of target vocabulary cards.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "reward": {
       "xp": 60,
       "vocabulary": ["key", "clock_tower", "fountain"]
@@ -54,7 +54,7 @@
     "type": "pronunciation",
     "title": "🗣️ Speech Articulation Clinic",
     "description": "Practice repeating greeting phrases aloud.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "reward": {
       "xp": 55,
       "vocabulary": ["bench"]
@@ -69,7 +69,7 @@
     "type": "listening",
     "title": "👂 Audio Comprehension Challenge",
     "description": "Listen to the spoken audio and choose the correct matching item.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "reward": {
       "xp": 50,
       "vocabulary": ["fountain"]
@@ -127,7 +127,7 @@
     "type": "object_hunt",
     "title": "🔍 Kitchen Object Hunt",
     "description": "Find target kitchen items in the room before time expires.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "reward": {
       "xp": 60,
       "vocabulary": ["fridge", "kettle"]
@@ -142,7 +142,7 @@
     "type": "drag_drop",
     "title": "🧩 Furniture Drag & Drop",
     "description": "Drag word tiles onto matching room drop zones.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "reward": {
       "xp": 65,
       "vocabulary": ["sofa", "lamp"]
@@ -163,7 +163,7 @@
     "type": "sentence_builder",
     "title": "🏗️ Sentence Builder Practice",
     "description": "Construct a complete sentence by ordering word blocks.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "reward": {
       "xp": 60,
       "grammar": "gt_greetings"
@@ -179,7 +179,7 @@
     "type": "drag_drop",
     "title": "🎨 Name the Color Challenge",
     "description": "Match color words (red, blue, green, yellow, white, black) to room items.",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "reward": {
       "xp": 70,
       "vocabulary": ["red", "blue", "green", "yellow", "white", "black"]
@@ -202,7 +202,7 @@
     "type": "listening",
     "title": "🔢 Count the Objects Challenge",
     "description": "Listen and count the furniture and items across your apartment rooms (one, two, three, four, five).",
-    "difficulty": "A0",
+    "difficulty": "A1",
     "reward": {
       "xp": 70,
       "vocabulary": ["one", "two", "three", "four", "five"]

@@ -65,17 +65,17 @@ Branching dialogue trees for Chapter 4 are stored as JSON files under `data/dial
 
 | Word / Term | CEFR | Category | Hotspot Object | Scene Location |
 | --- | --- | --- | --- | --- |
-| `crosswalk` | A0 | transport/structure | `crosswalk_stripes` | `crosswalk` |
-| `traffic light` | A0 | transport/appliance | `traffic_light` | `crosswalk` |
-| `direction sign` | A0 | directions/structure | `direction_sign` | `crosswalk`, `street` |
-| `post office` | A0 | places/building | `post_counter` | `post_office` |
-| `post box` | A0 | structure/street furniture | `post_box` | `post_office` |
-| `stamps` | A0 | item | `stamps` | `post_office` |
-| `pharmacy` | A0 | places/building | `pharmacy_counter` | `pharmacy` |
-| `medicine` | A0 | household/health | `medicine_shelf` | `pharmacy` |
-| `first aid` | A0 | item | `first_aid_box` | `pharmacy` |
-| `oven` | A0 | appliance | `oven` | `bakery` |
-| `go` | A0 | imperatives/actions | `direction_sign` | `crosswalk` |
+| `crosswalk` | A1 | transport/structure | `crosswalk_stripes` | `crosswalk` |
+| `traffic light` | A1 | transport/appliance | `traffic_light` | `crosswalk` |
+| `direction sign` | A1 | directions/structure | `direction_sign` | `crosswalk`, `street` |
+| `post office` | A1 | places/building | `post_counter` | `post_office` |
+| `post box` | A1 | structure/street furniture | `post_box` | `post_office` |
+| `stamps` | A1 | item | `stamps` | `post_office` |
+| `pharmacy` | A1 | places/building | `pharmacy_counter` | `pharmacy` |
+| `medicine` | A1 | household/health | `medicine_shelf` | `pharmacy` |
+| `first aid` | A1 | item | `first_aid_box` | `pharmacy` |
+| `oven` | A1 | appliance | `oven` | `bakery` |
+| `go` | A1 | imperatives/actions | `direction_sign` | `crosswalk` |
 | `turn left` | A1 | imperatives/directions | `direction_sign` | `crosswalk` |
 | `turn right` | A1 | imperatives/directions | `direction_sign` | `crosswalk` |
 | `next to` | A1 | prepositions | `direction_sign`, `diana_voyager` | `crosswalk` |
