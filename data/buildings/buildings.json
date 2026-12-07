@@ -2,10 +2,10 @@
   "bakery_facade": {
     "id": "bakery_facade",
     "name": {
-      "en": "Cosy Bakery",
-      "fr": "Boulangerie Cosy",
-      "it": "Panetteria Cosy",
-      "es": "Panadería Cosy",
+      "en": "COSY Bakery",
+      "fr": "Boulangerie COSY",
+      "it": "Panetteria COSY",
+      "es": "Panadería COSY",
       "de": "Gemütliche Bäckerei",
       "ru": "Уютная пекарня"
     },
