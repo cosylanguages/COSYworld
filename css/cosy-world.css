@@ -213,14 +213,15 @@ nav.main-nav a:hover, nav.main-nav a.active {
   background: var(--color-secondary);
   color: white;
   border: none;
-  padding: 0.8rem 2rem;
-  font-size: 1.1rem;
-  font-weight: bold;
-  border-radius: var(--radius-sm);
+  padding: 0 28px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 100px;
   cursor: pointer;
   transition: background 0.2s;
   text-decoration: none;
   display: inline-block;
+  min-height: 46px;
 }
 
 .btn-primary:hover:not(:disabled) {
