@@ -2,12 +2,11 @@
    COSYlanguages Design System - Typography
    ========================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
   /* Font Families */
-  --cosy-font-family-primary: 'Inter', system-ui, -apple-system, sans-serif;
-  --cosy-font-family-heading: 'Georgia', serif;
+  --cosy-font-family-primary: 'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --cosy-font-family-heading: 'Fraunces', 'Literata', Georgia, serif;
   --cosy-font-family-mono: 'Fira Code', 'Courier New', monospace;
 
   /* Font Sizes (Fluid Clamp / Rem Units) */

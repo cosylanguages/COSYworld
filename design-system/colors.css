@@ -3,95 +3,35 @@
    Without this the light tokens from this file landed on a dark canvas and left
    #1a1a1a headings on #0f172a (1.03:1). */
 :root {
-  /* A. Primary Colors */
-  --cosy-color-primary: #1d63ed;
-  --cosy-color-primary-dark: #0f40a8;
-  --cosy-color-primary-light: #4c85f6;
-
-  /* B. Secondary Colors (Accents) */
-  --cosy-color-secondary: #f59e0b;
-  --cosy-color-secondary-dark: #b45309;
-  --cosy-color-secondary-light: #fcd34d;
-
-  /* C. Functional Colors */
-  --cosy-color-success: #10b981;
-  --cosy-color-warning: #f59e0b;
-  --cosy-color-error: #dc2626;
-  --cosy-color-info: #3b82f6;
-
-  color-scheme: dark;
-
-  /* D. Neutral Colors (dark default) */
-    --cosy-color-text-primary: #f8fafc;
-    --cosy-color-text-secondary: #cbd5e1;
-    --cosy-color-text-muted: #94a3b8;
-
-    --cosy-color-bg-primary: #0f172a;
-    --cosy-color-bg-secondary: #1e293b;
-    --cosy-color-bg-tertiary: #334155;
-
-    --cosy-color-border-light: #334155;
-    --cosy-color-border-medium: #475569;
-    --cosy-color-border-dark: #64748b;
-
-    --cosy-color-primary-ink: #4c85f6;
-  --cosy-badge-english-ink: #93c5fd;
-    --cosy-badge-french-ink: #c4b5fd;
-    --cosy-badge-italian-ink: #fdba74;
-
-  /* E. Language-Specific Colors */
-  --cosy-lang-english: #2563eb;
-  --cosy-lang-french: #8b5cf6;
-  --cosy-lang-italian: #f97316;
-  --cosy-lang-russian: #dc2626;
-  --cosy-lang-greek: #0d9488;
+  --cosy-color-primary: #416B49;
+  --cosy-color-primary-dark: #2F5238;
+  --cosy-color-primary-light: #5A8F63;
+  --cosy-color-secondary: #D66161;
+  --cosy-color-secondary-dark: #B84318;
+  --cosy-color-secondary-light: #E8A0A0;
+  --cosy-color-success: #3E8E5A;
+  --cosy-color-warning: #945E05;
+  --cosy-color-error: #B84318;
+  --cosy-color-info: #0ABBB5;
+  color-scheme: light;
+  --cosy-color-text-primary: #1C1917;
+  --cosy-color-text-secondary: #4A4A4A;
+  --cosy-color-text-muted: #5C5957;
+  --cosy-color-bg-primary: #FAF7F2;
+  --cosy-color-bg-secondary: #FFFFFF;
+  --cosy-color-bg-tertiary: #F1EBE1;
+  --cosy-color-border-light: #E7E1D6;
+  --cosy-color-border-medium: #D8D0C2;
+  --cosy-color-border-dark: #B9AE9B;
+  --cosy-color-primary-ink: #2F5238;
+  --cosy-badge-english-ink: #416B49;
+  --cosy-badge-french-ink: #6B3F7C;
+  --cosy-badge-italian-ink: #945E05;
+  --cosy-lang-english: #416B49;
+  --cosy-lang-french: #6B3F7C;
+  --cosy-lang-italian: #945E05;
+  --cosy-lang-russian: #B84318;
+  --cosy-lang-greek: #0ABBB5;
 }
 
 /* Light Mode Overrides */
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="cosy-dark-disabled"]) {
-    --cosy-color-text-primary: #1a1a1a;
-    --cosy-color-text-secondary: #4b5563;
-    --cosy-color-text-muted: #5f6368;
-
-    --cosy-color-bg-primary: #ffffff;
-    --cosy-color-bg-secondary: #f5f5f5;
-    --cosy-color-bg-tertiary: #e0e0e0;
-
-    --cosy-color-border-light: #e2e8f0;
-    --cosy-color-border-medium: #cbd5e1;
-    --cosy-color-border-dark: #94a3b8;
-
-    --cosy-color-primary-ink: #0f40a8;
-    --cosy-color-primary-ink: #0f40a8;
-    --cosy-badge-english-ink: #1d4ed8;
-    --cosy-badge-french-ink: #6d28d9;
-    --cosy-badge-italian-ink: #9a3412;
-
-    color-scheme: light;
-  }
-}
-
-:root[data-theme="light"] {
-    --cosy-color-text-primary: #1a1a1a;
-    --cosy-color-text-secondary: #4b5563;
-    --cosy-color-text-muted: #5f6368;
-
-    --cosy-color-bg-primary: #ffffff;
-    --cosy-color-bg-secondary: #f5f5f5;
-    --cosy-color-bg-tertiary: #e0e0e0;
-
-    --cosy-color-border-light: #e2e8f0;
-    --cosy-color-border-medium: #cbd5e1;
-    --cosy-color-border-dark: #94a3b8;
-
-    --cosy-badge-english-ink: #1d4ed8;
-    --cosy-badge-french-ink: #6d28d9;
-    --cosy-badge-italian-ink: #9a3412;
-
-  color-scheme: light;
-}
-
-:root[data-theme="cosy-dark-disabled"] {
-  color-scheme: dark;
-}

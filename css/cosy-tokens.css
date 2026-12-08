@@ -64,12 +64,12 @@
     --cosy-color-plum-light:             #f5ede0;
 
     /* ── 2. Neutral & Surface Palette ────────────────────────────────────── */
-    --cosy-color-cream:                  #fdfcf8;
+    --cosy-color-cream:                  #FAF7F2;
     --cosy-color-cream-dark:             #f5ede0;
     --cosy-color-warm-white:             #FFFEFB;
     --cosy-color-surface:                #FFFFFF;
 
-    --cosy-color-ink:                    #2a2a2a;
+    --cosy-color-ink:                    #1C1917;
     --cosy-color-ink-soft:               #4a4a4a;
     --cosy-color-ink-muted:              #4a4a4a;
     --cosy-color-ink-faint:              #5c5957;
@@ -99,8 +99,8 @@
     --cosy-tag-sensitive-color:          #B91C1C;
 
     /* ── 3. Typography Scale ────────────────────────────────────────────── */
-    --cosy-font-sans:                    'Nunito', 'DM Sans', sans-serif;
-    --cosy-font-serif:                   'Fraunces', 'Lora', serif;
+    --cosy-font-sans:                    'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --cosy-font-serif:                   'Fraunces', 'Literata', Georgia, 'Times New Roman', serif;
     --cosy-font-mono:                    'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
 
     --cosy-font-size-xs:                 0.75rem;   /* 12px */
@@ -226,12 +226,12 @@
 
 /* ── 8. Dark Mode Theme Overrides ────────────────────────────────────────── */
 html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
-    --cosy-color-cream:                  #1a1f1a;
+    --cosy-color-cream:                  #181C18;
     --cosy-color-cream-dark:             #141914;
     --cosy-color-warm-white:             #222b22;
     --cosy-color-surface:                #222b22;
 
-    --cosy-color-ink:                    #e8f0e9;
+    --cosy-color-ink:                    #E8F0E9;
     --cosy-color-ink-soft:               #c8d8c9;
     --cosy-color-ink-muted:              #c8d8c9;
     --cosy-color-ink-faint:              #8a9e8b;

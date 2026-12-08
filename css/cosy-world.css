@@ -1,73 +1,24 @@
 /* COSY World Main Game Stylesheet */
 
 :root {
-  --color-bg: #0d1117;
-  --color-surface: #161b22;
-  --color-surface-hover: #21262d;
-  --color-border: #30363d;
-  --color-primary: #58a6ff;
-  --color-primary-hover: #79c0ff;
-  --color-secondary: #238636;
-  --color-secondary-hover: #2ea043;
-  --color-accent: #f0883e;
-  --color-text: #c9d1d9;
-  --color-text-bright: #f0f6fc;
-  --color-text-muted: #8b949e;
-  --color-gold: #d29922;
-
-  --font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-family-heading: "Georgia", "Times New Roman", serif;
-
-  --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
-
-  --shadow-card: 0 8px 24px rgba(0,0,0,0.3);
-  color-scheme: dark;
+  --color-bg: #FAF7F2;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F1EBE1;
+  --color-border: rgba(65, 107, 73, 0.18);
+  --color-primary: #416B49;
+  --color-primary-hover: #2F5238;
+  --color-secondary: #0ABBB5;
+  --color-secondary-hover: #089A95;
+  --color-accent: #D66161;
+  --color-text: #1C1917;
+  --color-text-bright: #1C1917;
+  --color-text-muted: #5C5957;
+  --color-gold: #945E05;
+  --shadow-card: 0 8px 24px rgba(28, 25, 23, 0.12);
+  color-scheme: light;
 }
 /* Light variant for the game shell (see design-system/colors.css for the same
    dark-first convention). */
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="cosy-dark-disabled"]) {
-    --color-bg: #f6f8fa;
-    --color-surface: #ffffff;
-    --color-surface-hover: #eef1f4;
-    --color-border: #d0d7de;
-    --color-primary: #0969da;
-    --color-primary-hover: #0550ae;
-    --color-secondary: #1a7f37;
-    --color-secondary-hover: #116329;
-    --color-accent: #bc4c00;
-    --color-text: #1f2328;
-    --color-text-bright: #0b0f14;
-    --color-text-muted: #59636e;
-    --color-gold: #9a6700;
-    --shadow-card: 0 8px 24px rgba(31, 35, 40, 0.12);
-    color-scheme: light;
-  }
-}
-
-:root[data-theme="light"] {
-  --color-bg: #f6f8fa;
-  --color-surface: #ffffff;
-  --color-surface-hover: #eef1f4;
-  --color-border: #d0d7de;
-  --color-primary: #0969da;
-  --color-primary-hover: #0550ae;
-  --color-secondary: #1a7f37;
-  --color-secondary-hover: #116329;
-  --color-accent: #bc4c00;
-  --color-text: #1f2328;
-  --color-text-bright: #0b0f14;
-  --color-text-muted: #59636e;
-  --color-gold: #9a6700;
-  --shadow-card: 0 8px 24px rgba(31, 35, 40, 0.12);
-  color-scheme: light;
-}
-
-:root[data-theme="cosy-dark-disabled"] { color-scheme: dark; }
-
-
 /* High Contrast Mode Override */
 body.high-contrast {
   --color-bg: #000000;

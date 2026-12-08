@@ -29,7 +29,7 @@
 
   /* Typography */
   --font-heading: 'Fraunces', -apple-system, BlinkMacSystemFont, Georgia, serif;
-  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Commissioner', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   /* Modern Geometry & Soft Layered Shadows */
   --radius-xl: 18px;
@@ -289,9 +289,9 @@ body.game-standalone {
 }
 
 @keyframes hotspotGlow {
-  0% { filter: drop-shadow(0 0 2px #3b82f6); }
-  50% { filter: drop-shadow(0 0 10px #2563eb); }
-  100% { filter: drop-shadow(0 0 2px #3b82f6); }
+  0% { filter: drop-shadow(0 0 2px #0ABBB5); }
+  50% { filter: drop-shadow(0 0 10px #089A95); }
+  100% { filter: drop-shadow(0 0 2px #0ABBB5); }
 }
 
 .cw-scene-layer-float {

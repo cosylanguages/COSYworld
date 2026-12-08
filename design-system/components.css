@@ -19,18 +19,18 @@
 }
 
 .cosy-btn-primary {
-  background-color: var(--cosy-color-primary, #1d63ed);
+  background-color: var(--cosy-color-primary, #416B49);
   color: white;
 }
 
 .cosy-btn-primary:hover {
-  background-color: var(--cosy-color-primary-dark, #0f40a8);
+  background-color: var(--cosy-color-primary-dark, #2F5238);
 }
 
 .cosy-btn-secondary {
   background-color: transparent;
-  border-color: var(--cosy-color-primary, #1d63ed);
-  color: var(--cosy-color-primary-ink, var(--cosy-color-primary, #1d63ed));
+  border-color: var(--cosy-color-primary, #416B49);
+  color: var(--cosy-color-primary-ink, var(--cosy-color-primary, #416B49));
 }
 
 .cosy-btn-secondary:hover {
@@ -61,6 +61,6 @@
   text-transform: uppercase;
 }
 
-.cosy-badge-english { background: rgba(37, 99, 235, 0.18); color: var(--cosy-badge-english-ink, #1d4ed8); }
-.cosy-badge-french { background: rgba(139, 92, 246, 0.18); color: var(--cosy-badge-french-ink, #6d28d9); }
+.cosy-badge-english { background: rgba(65, 107, 73, 0.15); color: var(--cosy-badge-english-ink, #416B49); }
+.cosy-badge-french { background: rgba(107, 63, 124, 0.15); color: var(--cosy-badge-french-ink, #6B3F7C); }
 .cosy-badge-italian { background: rgba(249, 115, 22, 0.18); color: var(--cosy-badge-italian-ink, #c2410c); }
