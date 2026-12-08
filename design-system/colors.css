@@ -49,7 +49,7 @@
 
 /* Light Mode Overrides */
 @media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
+  :root:not([data-theme="cosy-dark-disabled"]) {
     --cosy-color-text-primary: #1a1a1a;
     --cosy-color-text-secondary: #4b5563;
     --cosy-color-text-muted: #5f6368;
@@ -92,6 +92,6 @@
   color-scheme: light;
 }
 
-:root[data-theme="dark"] {
+:root[data-theme="cosy-dark-disabled"] {
   color-scheme: dark;
 }

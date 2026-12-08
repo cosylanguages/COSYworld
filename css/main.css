@@ -44,7 +44,7 @@
 }
 
 /* Dark variant for the warm life-sim palette. */
-@media (prefers-color-scheme: dark) {
+@media not all {
   :root:not([data-theme="light"]) {
     --blue-primary: #2f6f55;
     --blue-primary-text: #8fbfaa;
@@ -74,7 +74,7 @@
   }
 }
 
-:root[data-theme="dark"] {
+:root[data-theme="cosy-dark-disabled"] {
   --blue-primary: #2f6f55;
   --blue-primary-text: #8fbfaa;
   --blue-hover: #3c8568;

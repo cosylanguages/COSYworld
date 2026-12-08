@@ -28,7 +28,7 @@
 /* Light variant for the game shell (see design-system/colors.css for the same
    dark-first convention). */
 @media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
+  :root:not([data-theme="cosy-dark-disabled"]) {
     --color-bg: #f6f8fa;
     --color-surface: #ffffff;
     --color-surface-hover: #eef1f4;
@@ -65,7 +65,7 @@
   color-scheme: light;
 }
 
-:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="cosy-dark-disabled"] { color-scheme: dark; }
 
 
 /* High Contrast Mode Override */
