@@ -68,10 +68,11 @@
     --cosy-color-cream-dark:             #f5ede0;
     --cosy-color-warm-white:             #FFFEFB;
     --cosy-color-surface:                #FFFFFF;
+    --cosy-color-surface-raised:         #FFFFFF;
 
     --cosy-color-ink:                    #1C1917;
     --cosy-color-ink-soft:               #4a4a4a;
-    --cosy-color-ink-muted:              #4a4a4a;
+    --cosy-color-ink-muted:              #5C5957;
     --cosy-color-ink-faint:              #5c5957;
     --cosy-color-muted:                  #5c5957;
 
@@ -230,6 +231,7 @@ html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
     --cosy-color-cream-dark:             #141914;
     --cosy-color-warm-white:             #222b22;
     --cosy-color-surface:                #222b22;
+    --cosy-color-surface-raised:         #262C28;
 
     --cosy-color-ink:                    #E8F0E9;
     --cosy-color-ink-soft:               #c8d8c9;
