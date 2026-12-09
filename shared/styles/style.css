@@ -4,7 +4,7 @@
   --primary: #416B49;
   --primary-hover: #2F5238;
   --secondary: #0ABBB5;
-  --accent: #D66161;
+  --accent: #0CA2B0;
   --bg-dark: #FAF7F2;
   --bg-card: #FFFFFF;
   --bg-card-light: #FFFFFF;
@@ -155,7 +155,7 @@ a:hover {
 
 .char-card.selected {
   border-color: var(--accent);
-  background: rgba(214, 97, 97, 0.12);
+  background: rgba(12, 162, 176, 0.12);
 }
 
 .char-avatar {
