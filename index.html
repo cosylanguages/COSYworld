@@ -77,9 +77,7 @@
       <h2 style="font-family: 'Fraunces', serif; font-size: 1.8rem; margin-bottom: 0.5rem;">2. Select Target Language</h2>
       <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Immerse yourself directly into your target language. All 14 languages support voice lines and contextual vocabulary.</p>
 
-      <div class="lang-grid" id="lang-selection" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 1rem;">
-        <!-- Rendered via JavaScript -->
-      </div>
+      <div id="lang-selection"></div>
     </section>
 
     <!-- How To Play Section -->
@@ -114,6 +112,7 @@
     <p>Part of the <a href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" rel="noopener" style="color: var(--link-ink, var(--color-primary, #0969da)); text-decoration: underline;">COSYlanguages ecosystem</a> — Fully Standalone Open-World Language Learning RPG.</p>
   </footer>
 
+  <script src="/shared/vendor/language-menu.js" defer></script>
   <script type="module">
     import { gameEngine, LANGUAGES } from '/shared/engine/game-engine.js';
 
@@ -129,13 +128,20 @@
       });
     };
 
+    const ISO_BY_NAME = Object.fromEntries(LANGUAGES.map(l => [l.code, ({
+      english: 'en', french: 'fr', italian: 'it', spanish: 'es', german: 'de',
+      russian: 'ru', greek: 'el', portuguese: 'pt', armenian: 'hy', georgian: 'ka',
+      breton: 'br', tatar: 'tt', bashkir: 'ba', chuvash: 'cv'
+    })[l.code] || l.code]));
+    const NAME_BY_ISO = Object.fromEntries(Object.entries(ISO_BY_NAME).map(([name, iso]) => [iso, name]));
+
     window.selectLang = function(langCode) {
       selectedLang = langCode;
-      document.querySelectorAll('.lang-item').forEach(item => {
-        const isSel = item.dataset.lang === langCode;
-        item.style.borderColor = isSel ? 'var(--color-secondary, #10b981)' : 'var(--border)';
-        item.style.background = isSel ? 'rgba(16, 185, 129, 0.15)' : 'var(--surface)';
-      });
+      const select = document.getElementById('lang-select');
+      if (select && ISO_BY_NAME[langCode]) {
+        select.value = ISO_BY_NAME[langCode];
+        if (window.COSYLanguageMenu) window.COSYLanguageMenu.refresh(select);
+      }
     };
 
     window.startAdventure = function() {
@@ -154,17 +160,29 @@
     document.addEventListener('DOMContentLoaded', () => {
       gameEngine.init();
 
-      // Render 14 Languages Grid
+      // Five main languages stay visible; the other nine sit behind + 9 languages.
       const langContainer = document.getElementById('lang-selection');
-      langContainer.innerHTML = LANGUAGES.map(lang => `
-        <div class="lang-item ${lang.code === selectedLang ? 'selected' : ''}"
-             data-lang="${lang.code}"
-             onclick="selectLang('${lang.code}')"
-             style="display: flex; align-items: center; gap: 0.5rem; padding: 0.8rem; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; background: var(--surface);">
-          <span style="font-size: 1.4rem;">${lang.flag}</span>
-          <span style="font-weight: 500;">${lang.name}</span>
-        </div>
-      `).join('');
+      const langSelect = document.createElement('select');
+      langSelect.id = 'lang-select';
+      langSelect.setAttribute('data-language-menu', '');
+      langSelect.setAttribute('data-language-more-label', '+ 9 languages');
+      langSelect.setAttribute('aria-label', 'Target language');
+      LANGUAGES.forEach(lang => {
+        const option = document.createElement('option');
+        option.value = ISO_BY_NAME[lang.code] || lang.code;
+        option.textContent = lang.native || lang.name;
+        const badgeMap = { en: 'EN', fr: 'FR', it: 'IT', ru: 'РУ', el: 'ΕΛ', de: 'DE', es: 'ES', pt: 'PT', hy: 'ՀՅ', ka: 'ქარ', tt: 'ТТ', ba: 'БА', cv: 'ЧӐ', br: 'BR' };
+        const iso = ISO_BY_NAME[lang.code] || lang.code;
+        option.setAttribute('data-badge', badgeMap[iso] || iso.toUpperCase());
+        langSelect.appendChild(option);
+      });
+      langSelect.value = ISO_BY_NAME[selectedLang] || 'en';
+      langSelect.addEventListener('change', () => {
+        const name = NAME_BY_ISO[langSelect.value];
+        if (name) selectedLang = name;
+      });
+      langContainer.appendChild(langSelect);
+      if (window.COSYLanguageMenu) window.COSYLanguageMenu.enhance(langSelect);
 
       // Check Save State
       if (gameEngine.hasSave()) {
