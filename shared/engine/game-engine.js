@@ -26,7 +26,7 @@ export const CHARACTERS = {
     id: "james-york",
     name: "James York",
     role: "Town Explorer & Historian",
-    avatar: "/shared/assets/james-york.svg",
+    avatar: "/COSYworld/shared/assets/james-york.svg",
     bio: "Passionate about culture, city histories, and social dialogues. James loves guiding newcomers through COSY Town's districts.",
     voiceLang: "en-US",
     startingDistrict: "residential"
@@ -35,7 +35,7 @@ export const CHARACTERS = {
     id: "ella-bronx",
     name: "Ella Bronx",
     role: "Local Artisan & Chef",
-    avatar: "/shared/assets/ella-bronx.svg",
+    avatar: "/COSYworld/shared/assets/ella-bronx.svg",
     bio: "Master baker and community socialite. Ella introduces players to everyday culinary terms, shopping, and market conversations.",
     voiceLang: "en-US",
     startingDistrict: "commercial"
@@ -44,7 +44,7 @@ export const CHARACTERS = {
     id: "anna",
     name: "Anna",
     role: "Cultural Ambassador & Scholar",
-    avatar: "/shared/assets/anna.svg",
+    avatar: "/COSYworld/shared/assets/anna.svg",
     bio: "Enthusiastic linguist and traveler. Anna helps learners master nuances, grammar structures, and immersive situational quests.",
     voiceLang: "en-US",
     startingDistrict: "cultural"

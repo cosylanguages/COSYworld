@@ -87,7 +87,7 @@ nav.main-nav a:hover, nav.main-nav a.active {
 .hero-section {
   text-align: center;
   padding: 4rem 2rem;
-  background: linear-gradient(180deg, rgba(22,27,34,0.8) 0%, rgba(13,17,23,1) 100%), url('/shared/assets/district-commercial.svg');
+  background: linear-gradient(180deg, rgba(22,27,34,0.8) 0%, rgba(13,17,23,1) 100%), url('/COSYworld/shared/assets/district-commercial.svg');
   background-size: cover;
   background-position: center;
 }

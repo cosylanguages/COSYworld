@@ -112,9 +112,9 @@
     <p>Part of the <a href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" rel="noopener" style="color: var(--link-ink, var(--color-primary, #0969da)); text-decoration: underline;">COSYlanguages ecosystem</a> — Fully Standalone Open-World Language Learning RPG.</p>
   </footer>
 
-  <script src="/shared/vendor/language-menu.js" defer></script>
+  <script src="/COSYworld/shared/vendor/language-menu.js" defer></script>
   <script type="module">
-    import { gameEngine, LANGUAGES } from '/shared/engine/game-engine.js';
+    import { gameEngine, LANGUAGES } from '/COSYworld/shared/engine/game-engine.js';
 
     let selectedChar = 'james-york';
     let selectedLang = 'french';
@@ -147,12 +147,12 @@
     window.startAdventure = function() {
       gameEngine.selectCharacter(selectedChar);
       gameEngine.setLanguage(selectedLang);
-      window.location.href = '/game/index.html';
+      window.location.href = '/COSYworld/game/index.html';
     };
 
     window.continueGame = function() {
       if (gameEngine.hasSave()) {
-        window.location.href = '/game/index.html';
+        window.location.href = '/COSYworld/game/index.html';
       }
     };
 
@@ -201,7 +201,7 @@
 
       // Register PWA Service Worker
       if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('/sw.js').catch(err => console.log('SW Registration:', err));
+        navigator.serviceWorker.register('/COSYworld/sw.js').catch(err => console.log('SW Registration:', err));
       }
     });
   </script>

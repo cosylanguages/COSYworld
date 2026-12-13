@@ -103,7 +103,7 @@
   </main>
 
   <script type="module">
-    import { gameEngine } from '/shared/engine/game-engine.js';
+    import { gameEngine } from '/COSYworld/shared/engine/game-engine.js';
 
     window.speakLine = function(text) {
       gameEngine.speak(text);
@@ -112,7 +112,7 @@
     window.selectCharacter = function(charId) {
       gameEngine.selectCharacter(charId);
       alert('Selected James York as your active character!');
-      window.location.href = '/game/town-map/index.html';
+      window.location.href = '/COSYworld/game/town-map/index.html';
     };
 
     document.addEventListener('DOMContentLoaded', () => {

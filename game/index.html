@@ -99,14 +99,14 @@
   <script type="module" src="/COSYworld/js/main.js"></script>
 
   <script type="module">
-    import { gameEngine } from '/shared/engine/game-engine.js';
+    import { gameEngine } from '/COSYworld/shared/engine/game-engine.js';
 
     document.addEventListener('DOMContentLoaded', () => {
       if (gameEngine.state.characterId) {
         const nameEl = document.getElementById('cw-hud-name');
         const avatarEl = document.getElementById('cw-hud-avatar');
         if (nameEl) nameEl.textContent = gameEngine.state.characterId.replace('-', ' ').toUpperCase();
-        if (avatarEl) avatarEl.src = `/shared/assets/${gameEngine.state.characterId}.svg`;
+        if (avatarEl) avatarEl.src = `/COSYworld/shared/assets/${gameEngine.state.characterId}.svg`;
       }
     });
   </script>
