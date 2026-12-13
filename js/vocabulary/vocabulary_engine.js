@@ -144,4 +144,36 @@ export class VocabularyEngine {
         const state = this.spacedRepetitionState.get(vocabId);
         return state ? state.mastery : 0;
     }
+
+    /**
+     * Mastery stats for one vocabulary item, or overall stats for the whole database.
+     * @param {string} [vocabId]
+     * @returns {Object}
+     */
+    getStats(vocabId) {
+        if (vocabId) {
+            const state = this.spacedRepetitionState.get(vocabId);
+            return {
+                masteryLevel: state ? state.mastery : 0,
+                repetitions: state ? state.repetition : 0,
+                interval: state ? state.interval : 0,
+                efactor: state ? state.efactor : 2.5,
+                lastReviewed: state ? state.lastReviewed : null
+            };
+        }
+
+        const entries = this.getAllEntries();
+        let totalMastery = 0;
+        let masteredCount = 0;
+        entries.forEach(entry => {
+            const mastery = this.getVocabularyMastery(entry.id);
+            totalMastery += mastery;
+            if (mastery >= 80) masteredCount += 1;
+        });
+        return {
+            totalVocabulary: entries.length,
+            masteredCount,
+            averageMastery: entries.length ? Math.round(totalMastery / entries.length) : 0
+        };
+    }
 }
