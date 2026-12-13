@@ -1,13 +1,13 @@
-const CACHE_NAME = 'cosyworld-v1';
+const CACHE_NAME = 'cosyworld-v2';
 const ASSETS = [
-  '/',
-  '/index.html',
-  '/game/index.html',
-  '/game/town-map/index.html',
-  '/progress/index.html',
-  '/shared/styles/style.css',
-  '/shared/engine/game-engine.js',
-  '/manifest.json'
+  './',
+  './index.html',
+  './game/index.html',
+  './game/town-map/index.html',
+  './progress/index.html',
+  './shared/styles/style.css',
+  './shared/engine/game-engine.js',
+  './manifest.json'
 ];
 
 self.addEventListener('install', (evt) => {

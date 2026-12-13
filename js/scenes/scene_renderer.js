@@ -5,6 +5,21 @@
  * Supports streaming open-world rendering for seamless district transitions.
  */
 
+// Scene assets are stored relative to the site root (e.g. "assets/images/...").
+// Resolve them against the app root so they work from nested pages such as /game/.
+const APP_ROOT = typeof document !== 'undefined' && /^https?:/.test(import.meta.url)
+    ? new URL('../../', import.meta.url).href
+    : null;
+
+function resolveAssetUrl(path) {
+    if (!path) return path;
+    const value = String(path);
+    if (/^(https?:)?\/\//.test(value) || value.startsWith('/') || value.startsWith('data:') || value.startsWith('blob:')) {
+        return value;
+    }
+    return APP_ROOT ? new URL(value, APP_ROOT).href : value;
+}
+
 export class SceneRenderer {
     static loadedSceneCache = new Map();
 
@@ -179,7 +194,7 @@ export class SceneRenderer {
             }
 
             if (dist.backgroundImage) {
-                const backgroundImage = dist.backgroundImage.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+                const backgroundImage = resolveAssetUrl(dist.backgroundImage).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
                 html += `
                     <image href="${backgroundImage}" xlink:href="${backgroundImage}" x="0" y="0" width="800" height="500" preserveAspectRatio="xMidYMid slice" opacity="0.92" pointer-events="none" />
                     <rect x="0" y="0" width="800" height="500" fill="rgba(255, 248, 235, 0.16)" pointer-events="none" />
@@ -191,12 +206,14 @@ export class SceneRenderer {
                     .slice()
                     .sort((first, second) => (first.zIndex ?? 0) - (second.zIndex ?? 0))
                     .forEach(layer => {
-                        const source = String(layer.src || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+                        const source = String(resolveAssetUrl(layer.src) || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;');
                         if (!source) return;
                         const fallback = layer.fallback
-                            ? String(layer.fallback).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&apos;')
+                            ? String(resolveAssetUrl(layer.fallback)).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&apos;')
                             : '';
-                        const fallbackAttr = fallback ? ` onerror="this.setAttribute('href', '${fallback}')"` : '';
+                        const fallbackAttr = fallback
+                            ? ` onerror="this.setAttribute('href', '${fallback}')"`
+                            : ` onerror="this.style.display='none'"`;
                         const layerClass = layer.animation === 'float' ? 'cw-scene-layer cw-scene-layer-float' : 'cw-scene-layer';
                         html += `<image class="${layerClass}" href="${source}"${fallbackAttr} x="0" y="0" width="800" height="500" preserveAspectRatio="xMidYMid slice" opacity="${layer.opacity ?? 1}" pointer-events="none" />`;
                     });

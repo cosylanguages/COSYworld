@@ -44,8 +44,10 @@ body {
 /* Common Layout Elements */
 header.cosy-header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+  gap: 0.5rem;
   padding: 1rem 2rem;
   background: var(--color-surface);
   border-bottom: 1px solid var(--color-border);
@@ -69,7 +71,9 @@ header.cosy-header {
 
 nav.main-nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 1.5rem;
+  min-width: 0;
 }
 
 nav.main-nav a {
@@ -87,7 +91,7 @@ nav.main-nav a:hover, nav.main-nav a.active {
 .hero-section {
   text-align: center;
   padding: 4rem 2rem;
-  background: linear-gradient(180deg, rgba(22,27,34,0.8) 0%, rgba(13,17,23,1) 100%), url('/shared/assets/district-commercial.svg');
+  background: linear-gradient(180deg, rgba(22,27,34,0.8) 0%, rgba(13,17,23,1) 100%), url('/COSYworld/shared/assets/district-commercial.svg');
   background-size: cover;
   background-position: center;
 }
@@ -250,8 +254,10 @@ nav.main-nav a:hover, nav.main-nav a.active {
 /* HUD System */
 .hud-bar {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+  gap: 0.5rem;
   background: var(--color-surface);
   padding: 0.75rem 1.5rem;
   border-bottom: 2px solid var(--color-border);

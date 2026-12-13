@@ -5,12 +5,20 @@
  * Future-proofed for thousands of game assets via chunking and lazy-loading.
  */
 
+// Anchor data/ paths to the application data directory so the engine works
+// from nested pages (e.g. /game/) as well as the site root. In Node (tests)
+// this is null and the historical relative `data/` behaviour is preserved.
+const DATA_BASE = typeof document !== 'undefined' && /^https?:/.test(import.meta.url)
+    ? new URL('../../data/', import.meta.url).href
+    : null;
+
 export class AssetManager {
     /**
      * @param {Object} [config] - Optional configuration override.
      */
     constructor(config = {}) {
         this.basePath = config.basePath || 'data/';
+        this.dataBase = config.dataBase || DATA_BASE;
         /** @type {Map<string, any>} Cached assets indexed by key or path */
         this.cache = new Map();
         /** @type {Map<string, Promise<any>>} Active loading promises to avoid duplicate fetches */
@@ -33,14 +41,31 @@ export class AssetManager {
     }
 
     /**
+     * Resolve a path to a fetchable URL.
+     * Absolute URLs and root-relative paths are returned unchanged; `data/`
+     * and bare relative paths are anchored to the application data directory
+     * in the browser (see DATA_BASE) or to `basePath` elsewhere.
+     * @param {string} relativePath
+     * @returns {string}
+     */
+    resolvePath(relativePath) {
+        if (/^(https?:)?\/\//.test(relativePath) || relativePath.startsWith('/')) {
+            return relativePath;
+        }
+        if (this.dataBase) {
+            const rel = relativePath.startsWith('data/') ? relativePath.slice('data/'.length) : relativePath;
+            return new URL(rel, this.dataBase).href;
+        }
+        return `${this.basePath}${relativePath}`;
+    }
+
+    /**
      * Load JSON dataset from path or cached entry.
      * @param {string} relativePath - Relative path under basePath or full path.
      * @returns {Promise<any>} Parsed JSON content.
      */
     async loadJson(relativePath) {
-        const fullPath = relativePath.startsWith('http') || relativePath.startsWith('/') || relativePath.startsWith('data/')
-            ? relativePath
-            : `${this.basePath}${relativePath}`;
+        const fullPath = this.resolvePath(relativePath);
 
         if (this.cache.has(fullPath)) {
             return this.cache.get(fullPath);
@@ -92,7 +117,7 @@ export class AssetManager {
         if (this.cache.has(pathOrKey)) {
             return this.cache.get(pathOrKey);
         }
-        const fullPath = `${this.basePath}${pathOrKey}`;
+        const fullPath = this.resolvePath(pathOrKey);
         return this.cache.get(fullPath) || null;
     }
 
@@ -102,7 +127,7 @@ export class AssetManager {
      * @returns {boolean} Whether an asset was deleted.
      */
     unload(pathOrKey) {
-        const fullPath = pathOrKey.startsWith(this.basePath) ? pathOrKey : `${this.basePath}${pathOrKey}`;
+        const fullPath = this.resolvePath(pathOrKey);
         const result1 = this.cache.delete(pathOrKey);
         const result2 = this.cache.delete(fullPath);
         return result1 || result2;

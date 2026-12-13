@@ -15,21 +15,6 @@
       "file": "counter.webp",
       "zIndex": 10,
       "required": true
-    },
-    {
-      "id": "window_light",
-      "file": "window_light.webp",
-      "zIndex": 20,
-      "opacity": 0.45,
-      "required": false
-    },
-    {
-      "id": "steam",
-      "file": "steam.webp",
-      "zIndex": 30,
-      "opacity": 0.7,
-      "animation": "float",
-      "required": false
     }
   ],
   "objectsPath": "objects/",

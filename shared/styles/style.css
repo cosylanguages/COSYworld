@@ -81,8 +81,10 @@ a:hover {
 
 .cosy-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 1.5rem;
   align-items: center;
+  min-width: 0;
 }
 
 .cosy-links a {

@@ -55,7 +55,7 @@
   </main>
 
   <script type="module">
-    import { gameEngine } from '/shared/engine/game-engine.js';
+    import { gameEngine } from '/COSYworld/shared/engine/game-engine.js';
 
     let completed = { obj1: false, obj2: false };
 
@@ -80,7 +80,7 @@
     window.finishQuest = function() {
       gameEngine.completeQuest('grocery-shopping');
       alert('Quest Completed! +100 XP Earned! ⭐');
-      window.location.href = '/progress/index.html';
+      window.location.href = '/COSYworld/progress/index.html';
     };
   </script>
 </body>
