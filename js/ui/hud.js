@@ -196,7 +196,7 @@ export class HUDManager {
                 const obj = gameData.objects[objId];
                 if (!obj) return '';
                 const word = obj.words[lang] || obj.words.en || objId;
-                const vocabEntry = obj.vocabId && vocabEngine ? vocabEngine.getVocabulary(obj.vocabId) : null;
+                const vocabEntry = obj.vocabId && vocabEngine ? vocabEngine.getEntry(obj.vocabId) : null;
                 const vocabStats = obj.vocabId && vocabEngine ? vocabEngine.getStats(obj.vocabId) : null;
 
                 return `
@@ -211,7 +211,7 @@ export class HUDManager {
                                     🧠 ${vocabStats?.masteryLevel || 0}% Mastery
                                 </span>
                                 <span style="background:#f3f4f6; color:#374151; padding:0.15rem 0.4rem; border-radius:6px; font-weight:700;">
-                                    CEFR ${vocabEntry.difficulty}
+                                    CEFR ${vocabEntry.cefr || vocabEntry.difficulty}
                                 </span>
                             </div>
                         ` : ''}
