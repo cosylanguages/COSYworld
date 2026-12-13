@@ -123,6 +123,7 @@
       selectedChar = charId;
       document.querySelectorAll('.char-card').forEach(card => {
         const isSel = card.dataset.char === charId;
+        card.classList.toggle('selected', isSel);
         card.style.borderColor = isSel ? 'var(--link-ink, var(--color-primary, #0969da))' : 'var(--border)';
         card.querySelector('img').style.borderColor = isSel ? 'var(--link-ink, var(--color-primary, #0969da))' : 'var(--border)';
       });
@@ -147,6 +148,16 @@
     window.startAdventure = function() {
       gameEngine.selectCharacter(selectedChar);
       gameEngine.setLanguage(selectedLang);
+      // The game view runs a separate engine keyed on COSY_WORLD_STATE; carry the
+      // chosen target language over so the adventure starts in the right language.
+      try {
+        const coreKey = 'COSY_WORLD_STATE';
+        const previous = JSON.parse(localStorage.getItem(coreKey) || '{}');
+        const iso = ISO_BY_NAME[selectedLang] || selectedLang;
+        localStorage.setItem(coreKey, JSON.stringify({ ...previous, currentLang: iso }));
+      } catch (error) {
+        console.warn('Could not sync the selected language to the game view:', error);
+      }
       window.location.href = '/COSYworld/game/index.html';
     };
 

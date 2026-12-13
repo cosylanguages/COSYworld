@@ -102,6 +102,7 @@
     import { gameEngine } from '/COSYworld/shared/engine/game-engine.js';
 
     document.addEventListener('DOMContentLoaded', () => {
+      gameEngine.loadGame();
       if (gameEngine.state.characterId) {
         const nameEl = document.getElementById('cw-hud-name');
         const avatarEl = document.getElementById('cw-hud-avatar');
