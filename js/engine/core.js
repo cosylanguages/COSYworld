@@ -141,6 +141,8 @@ export class GameEngine {
             this.populateLanguageSelector();
             this.updatePlayerStats();
             await this.renderWorldViewport();
+            const startLoc = this.data.districts[this.state.currentLocationId];
+            this.updateHudLocation(startLoc ? this.localizationManager.getText(startLoc.name) : '');
             this.renderHudTab();
         } catch (e) {
             console.error('Failed to initialize COSY World Engine:', e);
@@ -521,6 +523,7 @@ export class GameEngine {
         }
 
         await this.renderWorldViewport();
+        this.updateHudLocation(this.localizationManager.getText(loc.name));
         if (showToastAlert) {
             const locName = this.localizationManager.getText(loc.name);
             this.showToast(`Entered ${locName} 🚪`);
@@ -536,6 +539,7 @@ export class GameEngine {
         this.audioManager.setDistrictAudio(activeState.room.ambientAudio);
         await this.renderWorldViewport();
         const roomName = this.localizationManager.getText(activeState.room.name);
+        this.updateHudLocation(roomName);
         this.showToast(`Entered ${roomName} 🚪`);
     }
 
@@ -548,6 +552,7 @@ export class GameEngine {
             this.audioManager.setDistrictAudio(loc.music, loc.ambientSounds);
         }
         await this.renderWorldViewport();
+        if (loc) this.updateHudLocation(this.localizationManager.getText(loc.name));
         this.showToast(`Stepped Outside 🌤️`);
     }
 
@@ -557,7 +562,14 @@ export class GameEngine {
         this.audioManager.setDistrictAudio(activeState.room.ambientAudio);
         await this.renderWorldViewport();
         const roomName = this.localizationManager.getText(activeState.room.name);
+        this.updateHudLocation(roomName);
         this.showToast(`Entered ${roomName} 🚪`);
+    }
+
+    updateHudLocation(name) {
+        if (typeof document === 'undefined' || !name) return;
+        const el = document.getElementById('cw-hud-location');
+        if (el) el.textContent = name;
     }
 
     async renderWorldViewport() {
