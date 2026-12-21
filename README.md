@@ -93,3 +93,7 @@ COSY World is part of the [COSYlanguages ecosystem](https://cosylanguages.github
   npx http-server -p 8080 .
   ```
 - Open `http://localhost:8080` in your web browser.
+
+## License
+
+Copyright (c) 2026 COSY Languages. All rights reserved. This repository is public so that it can be read and used online; it is not open source. See `LICENSE`.
