@@ -9,7 +9,7 @@ This document establishes the official synchronization policy and authority hier
 To prevent data divergence, duplicate maintenance, and drift across ecosystem repositories:
 
 1. **Vocabulary Canon Authority**:
-   - `vocabulary/_canonical/en/A1_master.json` in **COSYdata** is the **sole writable master copy** of the A1 English vocabulary canon for the entire COSY ecosystem.
+   - `vocabulary/_canonical/en/A1_master.json` in **COSYdictionary** is the **sole writable master copy** of the A1 English vocabulary canon for the entire COSY ecosystem.
 2. **Curriculum Canon Authority**:
    - `curriculum/en/general/*.json` (e.g., `A1.json`, `A2.json`, etc.) in **COSYlanguages** is the **sole writable master copy** of general-course curriculum data for the entire COSY ecosystem.
 3. **Read-Only Mirror Requirement**:
